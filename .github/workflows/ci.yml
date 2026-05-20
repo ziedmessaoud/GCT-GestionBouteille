@@ -14,6 +14,40 @@ on:
 
 jobs:
   # ─────────────────────────────────────────────
+  # .NET Framework 4.7.2 build (best-effort)
+  # continue-on-error: true — Web Application
+  # targets may not be available on the runner
+  # ─────────────────────────────────────────────
+  build-dotnet:
+    name: Build .NET Framework 4.7.2
+    runs-on: windows-latest
+    continue-on-error: true
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4.2.2
+
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2.0.0
+
+      - name: Setup NuGet
+        uses: NuGet/setup-nuget@v2.0.0
+
+      - name: Restore NuGet packages
+        continue-on-error: true
+        run: nuget restore Hakim.sln
+
+      - name: Build API project (Release)
+        continue-on-error: true
+        run: |
+          msbuild Hakim.GestionBouteille.Api\Hakim.GestionBouteille.Api.csproj `
+            /p:Configuration=Release `
+            /p:Platform=AnyCPU `
+            /p:VSToolsPath="" `
+            /m `
+            /verbosity:minimal
+
+  # ─────────────────────────────────────────────
   # Flutter mobile app
   # ─────────────────────────────────────────────
   build-flutter:
