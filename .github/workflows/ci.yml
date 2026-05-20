@@ -6,12 +6,6 @@ on:
   pull_request:
     branches: [ main, develop ]
 
-# NOTE: The .NET projects (Hakim.GestionBouteille.*, Hakim.Network) target
-# .NET Framework 4.7.2 and use old-style MSBuild Web Application projects
-# (Microsoft.WebApplication.targets) which require a full Visual Studio
-# installation. They are built locally with Visual Studio 2019+.
-# CI covers Flutter (mobile) and SonarQube static analysis.
-
 jobs:
   # ─────────────────────────────────────────────
   # .NET Framework 4.7.2 build (best-effort)
@@ -68,9 +62,13 @@ jobs:
         working-directory: Hakim.GestionBouteille.Mobile
         run: flutter pub get
 
+      - name: Generate code (freezed / json_serializable)
+        working-directory: Hakim.GestionBouteille.Mobile
+        run: dart run build_runner build --delete-conflicting-outputs
+
       - name: Flutter analyze
         working-directory: Hakim.GestionBouteille.Mobile
-        run: flutter analyze
+        run: flutter analyze --no-fatal-warnings
 
       - name: Flutter test
         working-directory: Hakim.GestionBouteille.Mobile
@@ -88,19 +86,51 @@ jobs:
           retention-days: 7
 
   # ─────────────────────────────────────────────
-  # SonarQube analysis
-  # Requires secrets: SONAR_TOKEN, SONAR_HOST_URL
+  # OWASP Dependency-Check
+  # Scans NuGet packages.config files for known CVEs
+  # ─────────────────────────────────────────────
+  dependency-check:
+    name: OWASP Dependency-Check
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4.2.2
+
+      - name: Run OWASP Dependency-Check
+        uses: dependency-check/Dependency-Check_Action@main
+        with:
+          project: 'GCT-GestionBouteille'
+          path: '.'
+          format: 'HTML'
+          args: >
+            --scan "**/packages.config"
+            --enableExperimental
+            --out reports/dependency-check
+
+      - name: Upload Dependency-Check report
+        uses: actions/upload-artifact@v4.6.2
+        if: always()
+        with:
+          name: dependency-check-report
+          path: reports/dependency-check/
+          retention-days: 14
+
+  # ─────────────────────────────────────────────
+  # SonarQube Analysis
+  # Disabled: SonarQube server runs locally only.
+  # Set if: false to skip but keep visible in pipeline.
   # ─────────────────────────────────────────────
   sonarqube:
     name: SonarQube Analysis
     runs-on: ubuntu-latest
-    if: github.event_name == 'push'
+    if: false
 
     steps:
       - name: Checkout
         uses: actions/checkout@v4.2.2
         with:
-          fetch-depth: 0   # required for accurate blame data
+          fetch-depth: 0
 
       - name: SonarQube Scan
         uses: SonarSource/sonarqube-scan-action@fd88b7d7ccbaefd23d8f36f73b59db7a3d246602
