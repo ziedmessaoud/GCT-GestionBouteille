@@ -115,8 +115,8 @@ jobs:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
         run: |
           dotnet sonarscanner begin `
-            /k:"YOUR_GITHUB_USERNAME_GCT-GestionBouteille" `
-            /o:"YOUR_GITHUB_USERNAME" `
+            /k:"ziedmessaoud_GCT-GestionBouteille" `
+            /o:"ziedmessaoud" `
             /d:sonar.host.url="https://sonarcloud.io" `
             /d:sonar.token="${{ secrets.SONAR_TOKEN }}"
 
