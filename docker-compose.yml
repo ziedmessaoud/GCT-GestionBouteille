@@ -1,0 +1,48 @@
+version: "3.8"
+
+# ─────────────────────────────────────────────────────────────────────────────
+# GCT — Gestion Bouteille: Docker Compose
+# NOTE: Windows containers required (ASP.NET Framework 4.7.2)
+#   docker-compose up --build
+# ─────────────────────────────────────────────────────────────────────────────
+
+services:
+
+  # REST API (ASP.NET Web API 5 / IIS / .NET Framework 4.7.2)
+  api:
+    build:
+      context: .
+      dockerfile: Hakim.GestionBouteille.Api/Dockerfile
+    image: gct-gestionbouteille-api:latest
+    container_name: gct_api
+    ports:
+      - "8080:80"
+    environment:
+      - ASPNET_ENV=Production
+    networks:
+      - gct_net
+    restart: unless-stopped
+
+  # SQL Server (for local dev / integration testing)
+  db:
+    image: mcr.microsoft.com/mssql/server:2019-latest
+    container_name: gct_db
+    environment:
+      SA_PASSWORD: "GCT_Dev@2024!"
+      ACCEPT_EULA: "Y"
+      MSSQL_PID: "Developer"
+    ports:
+      - "1433:1433"
+    volumes:
+      - gct_db_data:/var/opt/mssql
+      - ./SQL:/docker-entrypoint-initdb.d   # SQL init scripts
+    networks:
+      - gct_net
+    restart: unless-stopped
+
+networks:
+  gct_net:
+    driver: bridge
+
+volumes:
+  gct_db_data:

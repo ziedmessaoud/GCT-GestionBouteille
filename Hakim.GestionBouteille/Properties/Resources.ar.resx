@@ -1,0 +1,473 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=4.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- LOGIN FORM                                          -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Login_Title" xml:space="preserve">
+    <value>إدارة أسطوانات الغاز</value>
+  </data>
+  <data name="Login_Subtitle" xml:space="preserve">
+    <value>تسجيل الدخول إلى حسابك</value>
+  </data>
+  <data name="Login_Username" xml:space="preserve">
+    <value>اسم المستخدم</value>
+  </data>
+  <data name="Login_Password" xml:space="preserve">
+    <value>كلمة المرور</value>
+  </data>
+  <data name="Login_Button" xml:space="preserve">
+    <value>تسجيل الدخول</value>
+  </data>
+  <data name="Login_SigningIn" xml:space="preserve">
+    <value>جاري التسجيل…</value>
+  </data>
+  <data name="Login_EnterCredentials" xml:space="preserve">
+    <value>يرجى إدخال اسم المستخدم وكلمة المرور.</value>
+  </data>
+  <data name="Login_Failed" xml:space="preserve">
+    <value>فشل تسجيل الدخول</value>
+  </data>
+  <data name="Login_RememberMe" xml:space="preserve">
+    <value>تذكرني</value>
+  </data>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- DASHBOARD KPI CARDS                                 -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Dashboard_TotalBottles" xml:space="preserve">
+    <value>إجمالي الأسطوانات</value>
+  </data>
+  <data name="Dashboard_TodaysScans" xml:space="preserve">
+    <value>قراءات اليوم</value>
+  </data>
+  <data name="Dashboard_InMaintenance" xml:space="preserve">
+    <value>قيد الصيانة</value>
+  </data>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- QUICK ACTION TILES                                  -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Tile_Entry" xml:space="preserve">
+    <value>دخول</value>
+  </data>
+  <data name="Tile_Exit" xml:space="preserve">
+    <value>خروج</value>
+  </data>
+  <data name="Tile_Filling" xml:space="preserve">
+    <value>تعبئة</value>
+  </data>
+  <data name="Tile_Maintenance" xml:space="preserve">
+    <value>صيانة</value>
+  </data>
+  <data name="Tile_Painting" xml:space="preserve">
+    <value>طلاء</value>
+  </data>
+  <data name="Tile_Replacement" xml:space="preserve">
+    <value>استبدال</value>
+  </data>
+  <data name="Tile_Rejection" xml:space="preserve">
+    <value>رفض</value>
+  </data>
+  <data name="Tile_PressureTest" xml:space="preserve">
+    <value>اختبار الضغط</value>
+  </data>
+  <data name="Tile_Statistics" xml:space="preserve">
+    <value>إحصائيات</value>
+  </data>
+  <data name="Tile_Traceability" xml:space="preserve">
+    <value>تتبع</value>
+  </data>
+  <data name="Tile_ProgramBottle" xml:space="preserve">
+    <value>برمجة</value>
+  </data>
+  <data name="Tile_Reports" xml:space="preserve">
+    <value>تقارير</value>
+  </data>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- NAVIGATION SIDEBAR                                  -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Nav_Dashboard" xml:space="preserve">
+    <value>لوحة التحكم</value>
+  </data>
+  <data name="Nav_Administration" xml:space="preserve">
+    <value>الإدارة</value>
+  </data>
+  <data name="Nav_ManageUsers" xml:space="preserve">
+    <value>إدارة المستخدمين</value>
+  </data>
+  <data name="Nav_ManageRoles" xml:space="preserve">
+    <value>إدارة الأدوار</value>
+  </data>
+  <data name="Nav_AuditLogs" xml:space="preserve">
+    <value>سجل التدقيق</value>
+  </data>
+  <data name="Nav_DataManagement" xml:space="preserve">
+    <value>إدارة البيانات</value>
+  </data>
+  <data name="Nav_Manufacturers" xml:space="preserve">
+    <value>المصنعون</value>
+  </data>
+  <data name="Nav_Fillers" xml:space="preserve">
+    <value>جهات التعبئة</value>
+  </data>
+  <data name="Nav_Sites" xml:space="preserve">
+    <value>المواقع</value>
+  </data>
+  <data name="Nav_BottleTypes" xml:space="preserve">
+    <value>أنواع الأسطوانات</value>
+  </data>
+  <data name="Nav_Terminals" xml:space="preserve">
+    <value>الأجهزة الطرفية</value>
+  </data>
+  <data name="Nav_Options" xml:space="preserve">
+    <value>الخيارات</value>
+  </data>
+  <data name="Nav_TerminalsGroup" xml:space="preserve">
+    <value>الأجهزة</value>
+  </data>
+  <data name="Nav_TerminalDateTime" xml:space="preserve">
+    <value>تاريخ/وقت الجهاز</value>
+  </data>
+  <data name="Nav_GetAllTerminals" xml:space="preserve">
+    <value>جميع الأجهزة</value>
+  </data>
+  <data name="Nav_ConnectedTerminals" xml:space="preserve">
+    <value>الأجهزة المتصلة</value>
+  </data>
+  <data name="Nav_Reading" xml:space="preserve">
+    <value>القراءات</value>
+  </data>
+  <data name="Nav_AllData" xml:space="preserve">
+    <value>جميع البيانات</value>
+  </data>
+  <data name="Nav_Statistics" xml:space="preserve">
+    <value>الإحصائيات</value>
+  </data>
+  <data name="Nav_All" xml:space="preserve">
+    <value>الكل</value>
+  </data>
+  <data name="Nav_Incoming" xml:space="preserve">
+    <value>دخول</value>
+  </data>
+  <data name="Nav_Outcoming" xml:space="preserve">
+    <value>خروج</value>
+  </data>
+  <data name="Nav_Program" xml:space="preserve">
+    <value>البرمجة</value>
+  </data>
+  <data name="Nav_ProgramBottle" xml:space="preserve">
+    <value>برمجة أسطوانة</value>
+  </data>
+  <data name="Nav_ProgrammedBottles" xml:space="preserve">
+    <value>الأسطوانات المبرمجة</value>
+  </data>
+  <data name="Nav_ReportsGroup" xml:space="preserve">
+    <value>التقارير</value>
+  </data>
+  <data name="Nav_BottleHistory" xml:space="preserve">
+    <value>تاريخ الأسطوانات</value>
+  </data>
+  <data name="Nav_SingleBottle" xml:space="preserve">
+    <value>أسطوانة واحدة</value>
+  </data>
+  <data name="Nav_TodaysOperations" xml:space="preserve">
+    <value>عمليات اليوم</value>
+  </data>
+  <data name="Nav_StatisticsReport" xml:space="preserve">
+    <value>تقرير الإحصائيات</value>
+  </data>
+  <data name="Nav_TraceabilityGraphic" xml:space="preserve">
+    <value>رسم بياني للتتبع</value>
+  </data>
+  <data name="Nav_Exit" xml:space="preserve">
+    <value>خروج</value>
+  </data>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- PATENT CARD                                         -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Patent_Title" xml:space="preserve">
+    <value>نظام تتبع أسطوانات الغاز بتقنية RFID</value>
+  </data>
+  <data name="Patent_Description" xml:space="preserve">
+    <value>حل RFID مبتكر مصمم للبيئات المعدنية — يتيح التتبع الفوري وإدارة دورة الحياة الكاملة لأسطوانات الغاز الصناعية.</value>
+  </data>
+  <data name="Patent_Copyright" xml:space="preserve">
+    <value>© 2024 Hakim Technologie — جميع الحقوق محفوظة</value>
+  </data>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- OPERATIONS                                          -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Operation_Incomming" xml:space="preserve">
+    <value>دخول</value>
+  </data>
+  <data name="Operation_Outcomming" xml:space="preserve">
+    <value>خروج</value>
+  </data>
+  <data name="Operation_RejectingIn" xml:space="preserve">
+    <value>رفض داخل</value>
+  </data>
+  <data name="Operation_RejectingOut" xml:space="preserve">
+    <value>رفض خارج</value>
+  </data>
+  <data name="Operation_PaintingIn" xml:space="preserve">
+    <value>طلاء داخل</value>
+  </data>
+  <data name="Operation_PaintingOut" xml:space="preserve">
+    <value>طلاء خارج</value>
+  </data>
+  <data name="Operation_MaintenanceIn" xml:space="preserve">
+    <value>صيانة داخل</value>
+  </data>
+  <data name="Operation_MaintenanceOut" xml:space="preserve">
+    <value>صيانة خارج</value>
+  </data>
+  <data name="Operation_ReplacementIn" xml:space="preserve">
+    <value>استبدال داخل</value>
+  </data>
+  <data name="Operation_ReplacementOut" xml:space="preserve">
+    <value>استبدال خارج</value>
+  </data>
+  <data name="Operation_PressureTest" xml:space="preserve">
+    <value>اختبار الضغط</value>
+  </data>
+  <data name="Operation_Filling" xml:space="preserve">
+    <value>تعبئة</value>
+  </data>
+  <data name="FormCaption_Quit" xml:space="preserve">
+    <value>هل تريد فعلاً الخروج من التطبيق؟</value>
+  </data>
+  <data name="ToolStrips_Data" xml:space="preserve">
+    <value>البيانات</value>
+  </data>
+  <data name="ToolStrips_Statistics" xml:space="preserve">
+    <value>الإحصائيات</value>
+  </data>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- LIBELLÉS FORMULAIRES / BOUTONS                      -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Btn_Annuler" xml:space="preserve"><value>إلغاء</value></data>
+  <data name="Label_DateFabrication" xml:space="preserve"><value>تاريخ الصنع</value></data>
+  <data name="Label_Tare" xml:space="preserve"><value>الوزن الفارغ</value></data>
+  <data name="Label_IPParametres" xml:space="preserve"><value>معلمات IP</value></data>
+  <data name="Label_GereParServeur" xml:space="preserve"><value>تُدار بالخادم</value></data>
+  <data name="Label_IPAdresse" xml:space="preserve"><value>عنوان IP</value></data>
+  <data name="Label_BottleData" xml:space="preserve"><value>بيانات الأسطوانة</value></data>
+  <data name="Label_Bouteille" xml:space="preserve"><value>أسطوانة</value></data>
+  <data name="Label_Weight" xml:space="preserve"><value>الوزن</value></data>
+  <data name="Label_Pression" xml:space="preserve"><value>الضغط</value></data>
+  <data name="Label_Min" xml:space="preserve"><value>أدنى</value></data>
+  <data name="Label_Max" xml:space="preserve"><value>أقصى</value></data>
+  <data name="Label_Nom" xml:space="preserve"><value>الاسم</value></data>
+  <data name="Label_DernierEmplisseur" xml:space="preserve"><value>آخر جهة تعبئة</value></data>
+  <data name="Label_Previous" xml:space="preserve"><value>السابق</value></data>
+  <data name="Label_Next" xml:space="preserve"><value>التالي</value></data>
+  <data name="Label_ControlResult" xml:space="preserve"><value>نتيجة المراقبة</value></data>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- BOUTONS COMMUNS                                     -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Btn_Save" xml:space="preserve"><value>حفظ</value></data>
+  <data name="Btn_Close" xml:space="preserve"><value>إغلاق</value></data>
+  <data name="Btn_Delete" xml:space="preserve"><value>حذف</value></data>
+  <data name="Btn_Add" xml:space="preserve"><value>إضافة</value></data>
+  <data name="Btn_Modify" xml:space="preserve"><value>تعديل</value></data>
+  <data name="Btn_Search" xml:space="preserve"><value>بحث</value></data>
+  <data name="Btn_Print" xml:space="preserve"><value>طباعة</value></data>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- LIBELLÉS SUPPLÉMENTAIRES                           -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Label_Years" xml:space="preserve"><value>سنوات</value></data>
+  <data name="Label_ReplacementCadence" xml:space="preserve"><value>دورية الاستبدال</value></data>
+  <data name="Label_MaintenanceCadence" xml:space="preserve"><value>دورية الصيانة</value></data>
+  <data name="Label_PaintingCadence" xml:space="preserve"><value>دورية الطلاء</value></data>
+  <data name="Label_RejectingCadence" xml:space="preserve"><value>دورية الإتلاف</value></data>
+  <data name="Label_UpdateWeight" xml:space="preserve"><value>تحديث الوزن</value></data>
+  <data name="Label_DefaultSite" xml:space="preserve"><value>الموقع الافتراضي</value></data>
+  <data name="Label_DefaultManufacturer" xml:space="preserve"><value>المصنع الافتراضي</value></data>
+  <data name="Label_BottlesHistory" xml:space="preserve"><value>تاريخ الأسطوانات</value></data>
+  <data name="Label_Period" xml:space="preserve"><value>الفترة</value></data>
+  <data name="Label_FinalDate" xml:space="preserve"><value>تاريخ النهاية</value></data>
+  <data name="Label_BeginDate" xml:space="preserve"><value>تاريخ البداية</value></data>
+  <data name="Label_SearchBy" xml:space="preserve"><value>البحث بواسطة</value></data>
+  <data name="Label_BySite" xml:space="preserve"><value>حسب الموقع</value></data>
+  <data name="Label_ByOperation" xml:space="preserve"><value>حسب العملية</value></data>
+  <data name="Label_ByManufacturer" xml:space="preserve"><value>حسب المصنع</value></data>
+  <data name="Label_ByType" xml:space="preserve"><value>حسب النوع</value></data>
+  <data name="Label_ProgrammedBottles" xml:space="preserve"><value>الأسطوانات المبرمجة</value></data>
+  <data name="Label_Bottles" xml:space="preserve"><value>الأسطوانات</value></data>
+  <data name="Label_Fillers" xml:space="preserve"><value>جهات التعبئة</value></data>
+  <data name="Label_Manufacturers" xml:space="preserve"><value>المصنعون</value></data>
+  <data name="Label_Terminals" xml:space="preserve"><value>الأجهزة الطرفية</value></data>
+  <data name="Label_BottleTypes" xml:space="preserve"><value>أنواع الأسطوانات</value></data>
+  <data name="Label_ProgramChip" xml:space="preserve"><value>برمجة الرقاقة</value></data>
+  <data name="Label_CurrentWeight" xml:space="preserve"><value>الوزن الحالي</value></data>
+  <data name="Label_Rejecting" xml:space="preserve"><value>إتلاف</value></data>
+  <data name="Label_Maintenance" xml:space="preserve"><value>صيانة</value></data>
+  <data name="Label_Replacement" xml:space="preserve"><value>استبدال</value></data>
+  <data name="Label_Painting" xml:space="preserve"><value>طلاء</value></data>
+  <data name="Label_Filling" xml:space="preserve"><value>تعبئة</value></data>
+  <data name="Label_PressureTest" xml:space="preserve"><value>اختبار الضغط</value></data>
+  <data name="Label_PrintTitle" xml:space="preserve"><value>طباعة</value></data>
+  <data name="Label_Options" xml:space="preserve"><value>الخيارات</value></data>
+  <data name="Label_Configuration" xml:space="preserve"><value>الإعدادات</value></data>
+  <data name="Label_DisplayAll" xml:space="preserve"><value>عرض الكل</value></data>
+  <data name="Label_SearchGroup" xml:space="preserve"><value>بحث</value></data>
+  <data name="Admin_UserManagement" xml:space="preserve"><value>إدارة المستخدمين</value></data>
+  <data name="Admin_CreateNewUser" xml:space="preserve"><value>إنشاء مستخدم جديد</value></data>
+  <data name="Admin_Username" xml:space="preserve"><value>اسم المستخدم</value></data>
+  <data name="Admin_Password" xml:space="preserve"><value>كلمة المرور</value></data>
+  <data name="Admin_Role" xml:space="preserve"><value>الدور</value></data>
+  <data name="Admin_SelectRole" xml:space="preserve"><value>اختر دورًا...</value></data>
+  <data name="Admin_CreateUser" xml:space="preserve"><value>إنشاء مستخدم</value></data>
+  <data name="Admin_ExistingUsers" xml:space="preserve"><value>المستخدمون الحاليون</value></data>
+  <data name="Admin_DeleteUser" xml:space="preserve"><value>حذف المستخدم</value></data>
+  <data name="Admin_ResetPassword" xml:space="preserve"><value>إعادة تعيين كلمة المرور</value></data>
+  <data name="Admin_Refresh" xml:space="preserve"><value>تحديث</value></data>
+  <data name="Admin_LockedAccounts" xml:space="preserve"><value>الحسابات المقفلة (هجوم قوة غاشمة)</value></data>
+  <data name="Admin_Unlock" xml:space="preserve"><value>إلغاء القفل</value></data>
+  <data name="Admin_ColAttempts" xml:space="preserve"><value>المحاولات</value></data>
+  <data name="Admin_ColLastAttempt" xml:space="preserve"><value>آخر محاولة</value></data>
+  <data name="Admin_ColMinLocked" xml:space="preserve"><value>دقائق القفل</value></data>
+  <data name="Admin_ColUnlockAt" xml:space="preserve"><value>إلغاء القفل في</value></data>
+  <data name="Admin_RoleManagement" xml:space="preserve"><value>إدارة الأدوار</value></data>
+  <data name="Admin_Roles" xml:space="preserve"><value>الأدوار</value></data>
+  <data name="Admin_NewRoleName" xml:space="preserve"><value>اسم الدور الجديد...</value></data>
+  <data name="Admin_AddRole" xml:space="preserve"><value>+ إضافة دور</value></data>
+  <data name="Admin_DeleteSelectedRole" xml:space="preserve"><value>حذف الدور المحدد</value></data>
+  <data name="Admin_PermissionsForRole" xml:space="preserve"><value>صلاحيات الدور المحدد</value></data>
+  <data name="Admin_SavePermissions" xml:space="preserve"><value>حفظ الصلاحيات</value></data>
+  <data name="Admin_AuditLogs" xml:space="preserve"><value>سجل التدقيق</value></data>
+  <data name="Admin_Filter" xml:space="preserve"><value>تصفية</value></data>
+  <data name="Admin_From" xml:space="preserve"><value>من</value></data>
+  <data name="Admin_To" xml:space="preserve"><value>إلى</value></data>
+  <data name="Admin_Clear" xml:space="preserve"><value>مسح</value></data>
+  <data name="Admin_ExportCsv" xml:space="preserve"><value>تصدير Excel (CSV)</value></data>
+  <data name="Admin_AllUsers" xml:space="preserve"><value>جميع المستخدمين...</value></data>
+  <data name="Audit_ColUser" xml:space="preserve"><value>المستخدم</value></data>
+  <data name="Audit_ColAction" xml:space="preserve"><value>الإجراء</value></data>
+  <data name="Audit_ColModule" xml:space="preserve"><value>الوحدة</value></data>
+  <data name="Audit_ColDescription" xml:space="preserve"><value>الوصف</value></data>
+  <data name="Audit_ColDateTime" xml:space="preserve"><value>التاريخ / الوقت</value></data>
+  <data name="Audit_NoDataExport" xml:space="preserve"><value>لا توجد بيانات للتصدير.</value></data>
+  <data name="Audit_SaveExportTitle" xml:space="preserve"><value>حفظ تصدير Excel</value></data>
+  <data name="Audit_ExportDone" xml:space="preserve"><value>تم تصدير {0} سطر. فتح الملف؟</value></data>
+  <data name="Audit_ExportDoneTitle" xml:space="preserve"><value>اكتمل التصدير</value></data>
+  <data name="Audit_NoDataPrint" xml:space="preserve"><value>لا توجد بيانات للطباعة.</value></data>
+  <data name="Audit_PrintTitle" xml:space="preserve"><value>طباعة</value></data>
+  <data name="Audit_PrintPreviewTitle" xml:space="preserve"><value>معاينة قبل الطباعة — سجل التدقيق</value></data>
+  <data name="Audit_PrintHeader" xml:space="preserve"><value>سجل التدقيق</value></data>
+  <data name="Audit_CsvHeader" xml:space="preserve"><value>"التاريخ/الوقت","المستخدم","الإجراء","الوحدة","الوصف"</value></data>
+  <data name="Search_ColManufacturer" xml:space="preserve"><value>الصانع</value></data>
+  <data name="Search_ColType" xml:space="preserve"><value>النوع</value></data>
+  <data name="Label_BottleHistory" xml:space="preserve"><value>سجل القارورة</value></data>
+  <data name="Label_BottlesHistoryToday" xml:space="preserve"><value>سجل القوارير اليوم</value></data>
+  <data name="Label_BottleCaracteristics" xml:space="preserve"><value>خصائص القارورة</value></data>
+  <data name="Label_Statistics" xml:space="preserve"><value>إحصائيات</value></data>
+  <data name="Label_Operation" xml:space="preserve"><value>العملية</value></data>
+  <data name="Label_BottleType" xml:space="preserve"><value>نوع القارورة</value></data>
+  <data name="Label_Owner" xml:space="preserve"><value>المالك</value></data>
+  <data name="Label_UidTag" xml:space="preserve"><value>UidTag</value></data>
+  <data name="Dashboard_QuickActions" xml:space="preserve"><value>الإجراءات السريعة</value></data>
+  <data name="Report_StatisticsTitle" xml:space="preserve"><value>قوارير حسب النوع والموقع</value></data>
+  <data name="Report_BottlesHistoryTitle" xml:space="preserve"><value>سجل القوارير</value></data>
+  <data name="Report_BottleHistoryTitle" xml:space="preserve"><value>سجل قارورة</value></data>
+  <data name="Report_BottleHistoryTodayTitle" xml:space="preserve"><value>عمليات اليوم</value></data>
+  <data name="Report_ColType" xml:space="preserve"><value>النوع</value></data>
+  <data name="Report_ColSite" xml:space="preserve"><value>الموقع</value></data>
+  <data name="Report_ColQuantity" xml:space="preserve"><value>الكمية</value></data>
+  <data name="Report_ColDate" xml:space="preserve"><value>التاريخ</value></data>
+  <data name="Report_ColOperation" xml:space="preserve"><value>العملية</value></data>
+  <data name="Report_ColManufacturer" xml:space="preserve"><value>الصانع</value></data>
+  <data name="Report_ColSerialNumber" xml:space="preserve"><value>الرقم التسلسلي</value></data>
+  <data name="Nav_ActiveSessions" xml:space="preserve"><value>الجلسات النشطة</value></data>
+  <data name="ActiveSessions_Title" xml:space="preserve"><value>الجلسات النشطة</value></data>
+  <data name="ActiveSessions_Subtitle" xml:space="preserve"><value>المستخدمون المتصلون حالياً — تحديث تلقائي كل 30 ثانية</value></data>
+  <data name="ActiveSessions_ForceLogout" xml:space="preserve"><value>فرض الخروج</value></data>
+  <data name="ActiveSessions_ColUser" xml:space="preserve"><value>المستخدم</value></data>
+  <data name="ActiveSessions_ColLogin" xml:space="preserve"><value>تسجيل الدخول</value></data>
+  <data name="ActiveSessions_ColLastActivity" xml:space="preserve"><value>آخر نشاط</value></data>
+  <data name="ActiveSessions_ColIdle" xml:space="preserve"><value>خامل (دقيقة)</value></data>
+  <data name="ActiveSessions_ColMachine" xml:space="preserve"><value>الجهاز</value></data>
+  <data name="ActiveSessions_CannotLogoutSelf" xml:space="preserve"><value>لا يمكنك قطع اتصال جلستك الخاصة.</value></data>
+  <data name="ActiveSessions_NotAuthorized" xml:space="preserve"><value>غير مصرح</value></data>
+  <data name="ActiveSessions_ConfirmLogout" xml:space="preserve"><value>فرض قطع اتصال &apos;{0}&apos;؟</value></data>
+  <data name="ActiveSessions_Confirm" xml:space="preserve"><value>تأكيد</value></data>
+  <data name="ForceLogout_Title" xml:space="preserve"><value>تم إنهاء الجلسة</value></data>
+  <data name="ForceLogout_Message" xml:space="preserve"><value>قام أحد المسؤولين بإنهاء جلستك. لقد تم قطع اتصالك.</value></data>
+  <data name="Nav_StatisticsChart" xml:space="preserve"><value>الرسوم البيانية الإحصائية</value></data>
+  <data name="Chart_TabByOperation" xml:space="preserve"><value>حسب العملية</value></data>
+  <data name="Chart_TabByDay" xml:space="preserve"><value>عبر الزمن</value></data>
+  <data name="Chart_From" xml:space="preserve"><value>من</value></data>
+  <data name="Chart_To" xml:space="preserve"><value>إلى</value></data>
+  <data name="Chart_Days" xml:space="preserve"><value>آخر N أيام:</value></data>
+  <data name="Chart_Refresh" xml:space="preserve"><value>تحديث</value></data>
+  <data name="Chart_NoData" xml:space="preserve"><value>لا توجد بيانات للفترة المحددة.</value></data>
+  <data name="Chart_AxisCount" xml:space="preserve"><value>العدد</value></data>
+  <data name="Action_VIEW" xml:space="preserve"><value>عرض</value></data>
+  <data name="Action_CREATE" xml:space="preserve"><value>إنشاء</value></data>
+  <data name="Action_UPDATE" xml:space="preserve"><value>تعديل</value></data>
+  <data name="Action_DELETE" xml:space="preserve"><value>حذف</value></data>
+  <data name="Action_LOGIN" xml:space="preserve"><value>تسجيل الدخول</value></data>
+  <data name="Action_LOGOUT" xml:space="preserve"><value>تسجيل الخروج</value></data>
+  <data name="Action_FORCE_LOGOUT" xml:space="preserve"><value>فصل قسري</value></data>
+  <data name="Action_EXPORT" xml:space="preserve"><value>تصدير</value></data>
+  <data name="Action_PRINT" xml:space="preserve"><value>طباعة</value></data>
+  <data name="Action_UNLOCK" xml:space="preserve"><value>إلغاء القفل</value></data>
+  <data name="Module_Fillers" xml:space="preserve"><value>الحاشيات</value></data>
+  <data name="Module_Manufacturers" xml:space="preserve"><value>الصانعون</value></data>
+  <data name="Module_Options" xml:space="preserve"><value>الخيارات</value></data>
+  <data name="Module_Sites" xml:space="preserve"><value>المواقع</value></data>
+  <data name="Module_Terminals" xml:space="preserve"><value>الأجهزة</value></data>
+  <data name="Module_BottleTypes" xml:space="preserve"><value>أنواع القوارير</value></data>
+  <data name="Module_AuditLogs" xml:space="preserve"><value>سجل التدقيق</value></data>
+  <data name="Module_Auth" xml:space="preserve"><value>المصادقة</value></data>
+  <data name="Module_Sessions" xml:space="preserve"><value>الجلسات</value></data>
+  <data name="Module_Statistics" xml:space="preserve"><value>الإحصائيات</value></data>
+  <data name="Module_Reading" xml:space="preserve"><value>القراءة</value></data>
+  <data name="Module_Reports" xml:space="preserve"><value>التقارير</value></data>
+  <data name="Module_Program" xml:space="preserve"><value>البرمجة</value></data>
+  <data name="Module_Security" xml:space="preserve"><value>الأمان</value></data>
+</root>

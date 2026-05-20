@@ -1,0 +1,114 @@
+# ===========================
+# Visual Studio / .NET Framework
+# ===========================
+.vs/
+*.user
+*.suo
+*.userosscache
+*.sln.docstates
+*.userprefs
+
+# Build outputs
+[Bb]in/
+[Oo]bj/
+[Ll]og/
+[Ll]ogs/
+
+# NuGet packages (restored at build time)
+packages/
+*.nupkg
+*.snupkg
+project.lock.json
+project.fragment.lock.json
+artifacts/
+
+# Publish output
+publish/
+PublishProfiles/
+
+# Test results
+TestResults/
+*.trx
+*.coverage
+*.coveragexml
+
+# ReSharper
+.idea/
+_ReSharper*/
+*.DotSettings.user
+
+# Rider
+.idea/
+
+# NCrunch
+_NCrunch_*
+.*crunch*.local.xml
+nCrunchTemp_*
+
+# Windows
+Thumbs.db
+Desktop.ini
+$RECYCLE.BIN/
+*.lnk
+
+# ===========================
+# ASP.NET / IIS
+# ===========================
+*.pubxml
+*.pubxml.user
+Web.Debug.config
+Web.Release.config
+*.publishproj
+
+# ===========================
+# Flutter / Dart
+# ===========================
+# Build artifacts
+Hakim.GestionBouteille.Mobile/.dart_tool/
+Hakim.GestionBouteille.Mobile/.flutter-plugins
+Hakim.GestionBouteille.Mobile/.flutter-plugins-dependencies
+Hakim.GestionBouteille.Mobile/build/
+Hakim.GestionBouteille.Mobile/.packages
+
+# Android
+Hakim.GestionBouteille.Mobile/android/.gradle/
+Hakim.GestionBouteille.Mobile/android/local.properties
+Hakim.GestionBouteille.Mobile/android/key.properties
+Hakim.GestionBouteille.Mobile/android/app/google-services.json
+Hakim.GestionBouteille.Mobile/android/app/*.keystore
+Hakim.GestionBouteille.Mobile/android/app/*.jks
+
+# iOS
+Hakim.GestionBouteille.Mobile/ios/Pods/
+Hakim.GestionBouteille.Mobile/ios/.symlinks/
+
+# ===========================
+# Docker
+# ===========================
+.dockerignore
+
+# ===========================
+# Secrets / Config (never commit)
+# ===========================
+*.env
+.env
+.env.local
+appsettings.Production.json
+appsettings.Staging.json
+**/secrets.json
+connection-strings.json
+
+# ===========================
+# CI / SonarQube cache
+# ===========================
+.sonar/
+.scannerwork/
+coverage/
+
+# ===========================
+# Misc
+# ===========================
+*.orig
+*.bak
+*.tmp
+node_modules/

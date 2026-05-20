@@ -1,0 +1,81 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<project name="Hakim.GestionBouteille" description="New Zeus Project file" defaultSettingsOverride="False">
+  <objects>
+    <obj name="BE" uid="bb997abc-46b9-418d-a4fd-192586a5bd87" path="C:\Program Files (x86)\MyGeneration13\Templates\C#\CSharp_dOOdads_StoredProc.vbgen">
+      <items>
+        <item name="__dbConnectionString" type="System.String" val="Provider=SQLOLEDB.1;Integrated Security=SSPI;Persist Security Info=False;User ID=sa;Initial Catalog=GestionBouteille;Data Source=DEVELOPPEMENT04\SQLEXPRESS" />
+        <item name="__dbDriver" type="System.String" val="SQL" />
+        <item name="__dbLanguageMappingFileName" type="System.String" val="C:\Program Files\MyGeneration\Settings\Languages.xml" />
+        <item name="__dbTarget" type="System.String" val="SqlClient" />
+        <item name="__dbTargetMappingFileName" type="System.String" val="C:\Program Files\MyGeneration\Settings\DbTargets.xml" />
+        <item name="__defaultOutputPath" type="System.String" val="C:\Program Files\MyGeneration\GeneratedCode\" />
+        <item name="__defaultTemplatePath" type="System.String" val="C:\Program Files\MyGeneration\Templates\" />
+        <item name="__domainOverride" type="System.Boolean" val="True" />
+        <item name="__language" type="System.String" val="C#" />
+        <item name="__userMetaDataFileName" type="System.String" val="C:\Program Files\MyGeneration\Settings\UserMetaData.xml" />
+        <item name="__version" type="System.String" val="1.2.0.7" />
+        <item name="btnPath" type="System.String" val="" />
+        <item name="cmbDatabase" type="System.String" val="GestionBouteille" />
+        <item name="dbConnectionString" type="System.Boolean" val="True" />
+        <item name="dbDriver" type="System.String" val="SQL" />
+        <item name="defaultOutputPath" type="System.String" val="C:\Program Files\MyGeneration\GeneratedCode\" />
+        <item name="defaultTemplatePath" type="System.String" val="C:\Program Files\MyGeneration\Templates\" />
+        <item name="lstTables" type="System.Collections.ArrayList" val="System.String|H|Bottles;" />
+        <item name="prefix" type="System.Boolean" val="True" />
+        <item name="trimName" type="System.Boolean" val="True" />
+        <item name="txtNamespace" type="System.String" val="Hakim.GestionBouteille.Data" />
+        <item name="txtPath" type="System.String" val="E:\Projets\VS2005\Hakim.GestionBouteille.Data" />
+      </items>
+    </obj>
+    <obj name="BE Concrete" uid="545956e4-940d-450e-af5f-dfdf8dbdc3b4" path="C:\Program Files (x86)\MyGeneration13\Templates\C#\CSharp_SQL_dOOdads_ConcreteClass.vbgen">
+      <items>
+        <item name="__dbConnectionString" type="System.String" val="Provider=SQLOLEDB.1;Integrated Security=SSPI;Persist Security Info=False;User ID=sa;Initial Catalog=GestionBouteille;Data Source=DEVELOPPEMENT04\SQLEXPRESS" />
+        <item name="__dbDriver" type="System.String" val="SQL" />
+        <item name="__dbLanguageMappingFileName" type="System.String" val="C:\Program Files\MyGeneration\Settings\Languages.xml" />
+        <item name="__dbTarget" type="System.String" val="SqlClient" />
+        <item name="__dbTargetMappingFileName" type="System.String" val="C:\Program Files\MyGeneration\Settings\DbTargets.xml" />
+        <item name="__defaultOutputPath" type="System.String" val="C:\Program Files\MyGeneration\GeneratedCode\" />
+        <item name="__defaultTemplatePath" type="System.String" val="C:\Program Files\MyGeneration\Templates\" />
+        <item name="__domainOverride" type="System.Boolean" val="True" />
+        <item name="__language" type="System.String" val="C#" />
+        <item name="__userMetaDataFileName" type="System.String" val="C:\Program Files\MyGeneration\Settings\UserMetaData.xml" />
+        <item name="__version" type="System.String" val="1.2.0.7" />
+        <item name="btnPath" type="System.String" val="" />
+        <item name="cmbDatabase" type="System.String" val="GestionBouteille" />
+        <item name="dbConnectionString" type="System.Boolean" val="True" />
+        <item name="dbDriver" type="System.String" val="SQL" />
+        <item name="defaultOutputPath" type="System.String" val="C:\Program Files\MyGeneration\GeneratedCode\" />
+        <item name="defaultTemplatePath" type="System.String" val="C:\Program Files\MyGeneration\Templates\" />
+        <item name="lstTables" type="System.Collections.ArrayList" val="System.String|H|Bottles;" />
+        <item name="txtNamespace" type="System.String" val="Hakim.GestionBouteille.Data" />
+        <item name="txtPath" type="System.String" val="E:\Projets\VS2005\Hakim.GestionBouteille.Data" />
+      </items>
+    </obj>
+    <obj name="SP" uid="10998336-5037-496c-a163-050060de065a" path="C:\Program Files\MyGeneration\Templates\Microsoft_SQL_Server\SQL_StoredProcs.vbgen">
+      <items>
+        <item name="__dbConnectionString" type="System.String" val="Provider=SQLOLEDB.1;Integrated Security=SSPI;Persist Security Info=False;User ID=sa;Initial Catalog=GestionBouteille;Data Source=DEVELOPPEMENT04\SQLEXPRESS" />
+        <item name="__dbDriver" type="System.String" val="SQL" />
+        <item name="__dbLanguageMappingFileName" type="System.String" val="C:\Program Files\MyGeneration\Settings\Languages.xml" />
+        <item name="__dbTarget" type="System.String" val="SqlClient" />
+        <item name="__dbTargetMappingFileName" type="System.String" val="C:\Program Files\MyGeneration\Settings\DbTargets.xml" />
+        <item name="__defaultOutputPath" type="System.String" val="C:\Program Files\MyGeneration\GeneratedCode\" />
+        <item name="__defaultTemplatePath" type="System.String" val="C:\Program Files\MyGeneration\Templates\" />
+        <item name="__domainOverride" type="System.Boolean" val="True" />
+        <item name="__language" type="System.String" val="C#" />
+        <item name="__userMetaDataFileName" type="System.String" val="C:\Program Files\MyGeneration\Settings\UserMetaData.xml" />
+        <item name="__version" type="System.String" val="1.2.0.7" />
+        <item name="btnPath" type="System.String" val="" />
+        <item name="chk2005" type="System.Boolean" val="True" />
+        <item name="chkAlter" type="System.Boolean" val="False" />
+        <item name="chkGenDoc" type="System.Boolean" val="True" />
+        <item name="cmbDatabase" type="System.String" val="GestionBouteille" />
+        <item name="dbConnectionString" type="System.Boolean" val="True" />
+        <item name="dbDriver" type="System.String" val="SQL" />
+        <item name="defaultOutputPath" type="System.String" val="C:\Program Files\MyGeneration\GeneratedCode\" />
+        <item name="defaultTemplatePath" type="System.String" val="C:\Program Files\MyGeneration\Templates\" />
+        <item name="lstTables" type="System.Collections.ArrayList" val="System.String|H|Bottles;" />
+        <item name="txtPath" type="System.String" val="E:\Projets\VS2005\Hakim.GestionBouteille.Data\Generation\SP" />
+      </items>
+    </obj>
+  </objects>
+</project>

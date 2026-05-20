@@ -1,0 +1,102 @@
+﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="Current">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{068844B5-40FA-4A0A-948C-2EF3FD778AC0}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Hakim.GestionBouteille.Data</RootNamespace>
+    <AssemblyName>Hakim.GestionBouteille.Data</AssemblyName>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>2.0</OldToolsVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="MyGeneration.dOOdads_2005, Version=5.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\MyGeneration\Architectures\dOOdads\CSharp\MyGeneration.dOOdads\bin\Debug\MyGeneration.dOOdads_2005.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Addresses.cs" />
+    <Compile Include="App.cs" />
+    <Compile Include="Bottles.cs" />
+    <Compile Include="BottlesEntities.cs" />
+    <Compile Include="BottlesTypes.cs" />
+    <Compile Include="Countries.cs" />
+    <Compile Include="Fillers.cs" />
+    <Compile Include="Manufacturers.cs" />
+    <Compile Include="Options.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="Roles.cs" />
+    <Compile Include="Sites.cs" />
+    <Compile Include="Terminals.cs" />
+    <Compile Include="Users .cs" />
+    <Compile Include="_Addresses.cs" />
+    <Compile Include="_Bottles.cs" />
+    <Compile Include="_BottlesEntities.cs" />
+    <Compile Include="_BottlesTypes.cs" />
+    <Compile Include="_Countries.cs" />
+    <Compile Include="_Fillers.cs" />
+    <Compile Include="_Manufacturers.cs" />
+    <Compile Include="_Options.cs" />
+    <Compile Include="_Sites.cs" />
+    <Compile Include="_Terminals.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="_Roles.cs" />
+    <Compile Include="_Users.cs" />
+    <Compile Include="_AuditLogs.cs" />
+    <Compile Include="AuditLogs.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Hakim.GestionBouteille.Shared\Hakim.GestionBouteille.Shared.csproj">
+      <Project>{D09366C7-D377-43C7-8DD5-91E3A32C1644}</Project>
+      <Name>Hakim.GestionBouteille.Shared</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.fr.resx" />
+    <EmbeddedResource Include="Properties\Resources.ar.resx" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

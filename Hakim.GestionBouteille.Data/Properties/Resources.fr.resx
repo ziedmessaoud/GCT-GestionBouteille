@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <!-- Colonnes par défaut des grilles -->
+  <data name="Default_Address" xml:space="preserve"><value>Adresse</value></data>
+  <data name="Default_Code" xml:space="preserve"><value>Code</value></data>
+  <data name="Default_LastFiller" xml:space="preserve"><value>Dernier emplisseur</value></data>
+  <data name="Default_LastFillerSite" xml:space="preserve"><value>Site du dernier emplisseur</value></data>
+  <data name="Default_Manufacturer" xml:space="preserve"><value>Fabricant</value></data>
+  <data name="Default_ManufacturingDate" xml:space="preserve"><value>Date de fabrication</value></data>
+  <data name="Default_MaxPressure" xml:space="preserve"><value>Pression maximale</value></data>
+  <data name="Default_MinPressure" xml:space="preserve"><value>Pression minimale</value></data>
+  <data name="Default_Name" xml:space="preserve"><value>Nom</value></data>
+  <data name="Default_Type" xml:space="preserve"><value>Type</value></data>
+  <data name="Default_Weight" xml:space="preserve"><value>Poids</value></data>
+
+  <!-- Colonnes Bouteilles -->
+  <data name="Bottles_NextMaintenanceDate" xml:space="preserve"><value>Prochaine maintenance</value></data>
+  <data name="Bottles_NextPaintingDate" xml:space="preserve"><value>Prochaine peinture</value></data>
+  <data name="Bottles_NextRejectingDate" xml:space="preserve"><value>Prochaine réforme</value></data>
+  <data name="Bottles_NextReplacementDate" xml:space="preserve"><value>Prochain remplacement</value></data>
+  <data name="Bottles_PreviousFillingDate" xml:space="preserve"><value>Dernier remplissage</value></data>
+  <data name="Bottles_PreviousMaintenanceDate" xml:space="preserve"><value>Dernière maintenance</value></data>
+  <data name="Bottles_PreviousPaintingDate" xml:space="preserve"><value>Dernière peinture</value></data>
+  <data name="Bottles_PreviousRejectingDate" xml:space="preserve"><value>Dernière réforme</value></data>
+  <data name="Bottles_PreviousReplacementDate" xml:space="preserve"><value>Dernier remplacement</value></data>
+
+  <!-- Colonnes BottlesEntities -->
+  <data name="BottlesEntities_ControlResult" xml:space="preserve"><value>Résultat contrôle</value></data>
+  <data name="BottlesEntities_CurrentDate" xml:space="preserve"><value>Date actuelle</value></data>
+  <data name="BottlesEntities_NextDate" xml:space="preserve"><value>Date suivante</value></data>
+  <data name="BottlesEntities_Owner" xml:space="preserve"><value>Emplisseur</value></data>
+  <data name="BottlesEntities_OwnerSite" xml:space="preserve"><value>Site emplisseur</value></data>
+  <data name="BottlesEntities_PreviousDate" xml:space="preserve"><value>Date précédente</value></data>
+
+  <!-- Colonnes Terminaux -->
+  <data name="Terminals_IP" xml:space="preserve"><value>Adresse IP</value></data>
+  <data name="Terminals_ManageByServer" xml:space="preserve"><value>Géré par serveur</value></data>
+  <data name="Terminals_Port" xml:space="preserve"><value>Port</value></data>
+</root>

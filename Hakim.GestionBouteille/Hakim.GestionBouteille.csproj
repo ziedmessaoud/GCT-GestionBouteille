@@ -1,0 +1,638 @@
+﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="12.0">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{DA0B6025-71B2-476F-9407-8A3284A1281C}</ProjectGuid>
+    <OutputType>WinExe</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Hakim.GestionBouteille</RootNamespace>
+    <AssemblyName>Hakim.GestionBouteille</AssemblyName>
+    <ManifestCertificateThumbprint>E56D7ADBD043A4061BEF6C4EDBFF36372988B48D</ManifestCertificateThumbprint>
+    <ManifestKeyFile>Hakim.GestionBouteille_TemporaryKey.pfx</ManifestKeyFile>
+    <GenerateManifests>true</GenerateManifests>
+    <SignManifests>false</SignManifests>
+    <PublishUrl>E:\setups\gestionBouteille\</PublishUrl>
+    <Install>true</Install>
+    <InstallFrom>Disk</InstallFrom>
+    <UpdateEnabled>false</UpdateEnabled>
+    <UpdateMode>Foreground</UpdateMode>
+    <UpdateInterval>7</UpdateInterval>
+    <UpdateIntervalUnits>Days</UpdateIntervalUnits>
+    <UpdatePeriodically>false</UpdatePeriodically>
+    <UpdateRequired>false</UpdateRequired>
+    <MapFileExtensions>true</MapFileExtensions>
+    <ApplicationVersion>1.0.0.%2a</ApplicationVersion>
+    <IsWebBootstrapper>false</IsWebBootstrapper>
+    <BootstrapperEnabled>true</BootstrapperEnabled>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>2.0</OldToolsVersion>
+    <ApplicationRevision>1</ApplicationRevision>
+    <TargetFrameworkVersion>v4.7.2</TargetFrameworkVersion>
+    <TargetFrameworkProfile />
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+    <Prefer32Bit>false</Prefer32Bit>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="CrystalDecisions.CrystalReports.Engine, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.ReportSource, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Shared, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="CrystalDecisions.Windows.Forms, Version=13.0.4000.0, Culture=neutral, PublicKeyToken=692fbea5521e1304, processorArchitecture=MSIL" />
+    <Reference Include="Graph, Version=1.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>..\..\..\Projets01\Khaled\Recherche\ControlGraphique\Graph\Graph\bin\Release\Graph.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.CSharp" />
+    <Reference Include="Microsoft.IdentityModel.JsonWebTokens, Version=6.15.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IdentityModel.JsonWebTokens.6.15.1\lib\net461\Microsoft.IdentityModel.JsonWebTokens.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Logging, Version=6.15.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IdentityModel.Logging.6.15.1\lib\net461\Microsoft.IdentityModel.Logging.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.IdentityModel.Tokens, Version=6.15.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\Microsoft.IdentityModel.Tokens.6.15.1\lib\net461\Microsoft.IdentityModel.Tokens.dll</HintPath>
+    </Reference>
+    <Reference Include="Microsoft.VisualBasic" />
+    <Reference Include="MyGeneration.dOOdads_2005, Version=5.0.0.0, Culture=neutral, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\Program Files\MyGeneration\Architectures\dOOdads\CSharp\MyGeneration.dOOdads\bin\Debug\MyGeneration.dOOdads_2005.dll</HintPath>
+    </Reference>
+    <Reference Include="BCrypt.Net-Next">
+      <HintPath>..\packages\BCrypt.Net-Next.3.1.3\lib\net45\BCrypt.Net-Next.dll</HintPath>
+    </Reference>
+    <Reference Include="System" />
+    <Reference Include="System.Configuration" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Deployment" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.IdentityModel.Tokens.Jwt, Version=6.15.1.0, Culture=neutral, PublicKeyToken=31bf3856ad364e35, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.IdentityModel.Tokens.Jwt.6.15.1\lib\net461\System.IdentityModel.Tokens.Jwt.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Net.Http" />
+    <Reference Include="System.Runtime.CompilerServices.Unsafe, Version=4.0.4.1, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <HintPath>..\packages\System.Runtime.CompilerServices.Unsafe.4.5.3\lib\net461\System.Runtime.CompilerServices.Unsafe.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Web" />
+    <Reference Include="System.Web.Services, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a, processorArchitecture=MSIL">
+      <SpecificVersion>False</SpecificVersion>
+      <HintPath>C:\WINDOWS\assembly\GAC_MSIL\System.Web.Services\2.0.0.0__b03f5f7f11d50a3a\System.Web.Services.dll</HintPath>
+    </Reference>
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Windows.Forms.DataVisualization" />
+    <Reference Include="System.Xml" />
+    <Reference Include="DevExpress.Data.v20.1">
+      <HintPath>..\Libs\DevExpress.Data.v20.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Data.Desktop.v20.1" />
+    <Reference Include="DevExpress.Utils.v20.1">
+      <HintPath>..\Libs\DevExpress.Utils.v20.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Utils.v20.1.UI">
+      <HintPath>..\Libs\DevExpress.Utils.v20.1.UI.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraEditors.v20.1">
+      <HintPath>..\Libs\DevExpress.XtraEditors.v20.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraBars.v20.1">
+      <HintPath>..\Libs\DevExpress.XtraBars.v20.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Images.v20.1">
+      <HintPath>..\Libs\DevExpress.Images.v20.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Printing.v20.1.Core">
+      <HintPath>..\Libs\DevExpress.Printing.v20.1.Core.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.XtraPrinting.v20.1">
+      <HintPath>bin\Debug\DevExpress.XtraPrinting.v20.1.dll</HintPath>
+    </Reference>
+    <Reference Include="DevExpress.Sparkline.v20.1.Core">
+      <HintPath>..\Libs\DevExpress.Sparkline.v20.1.Core.dll</HintPath>
+    </Reference>
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="Controls\Adresse.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\Adresse.Designer.cs">
+      <DependentUpon>Adresse.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\RechercheBouteille.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\RechercheBouteille.Designer.cs">
+      <DependentUpon>RechercheBouteille.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Bouteille.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Bouteille.Designer.cs">
+      <DependentUpon>Bouteille.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Bouteilles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Bouteilles.Designer.cs">
+      <DependentUpon>Bouteilles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Bouteilles1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Bouteilles1.Designer.cs">
+      <DependentUpon>Bouteilles1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\BottleForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\BottleForm.Designer.cs">
+      <DependentUpon>BottleForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\BottlesForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\BottlesForm.Designer.cs">
+      <DependentUpon>BottlesForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Emplisseur.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Emplisseur.Designer.cs">
+      <DependentUpon>Emplisseur.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Options.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Options.Designer.cs">
+      <DependentUpon>Options.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\StatisticForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\StatisticForm.Designer.cs">
+      <DependentUpon>StatisticForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Test\BottleCaracteristics.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Test\BottleCaracteristics.Designer.cs">
+      <DependentUpon>BottleCaracteristics.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\ReportForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\ReportForm.Designer.cs">
+      <DependentUpon>ReportForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\BottlesHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\BottlesHistory.Designer.cs">
+      <DependentUpon>BottlesHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Test\Etats\BottleHistory1.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BottleHistory1.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\BottleHistory.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BottleHistory.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\BottleHistoryToday.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BottleHistoryToday.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Test\Etats\BottlesHistory.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BottlesHistory.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\BottlesHistory.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BottlesHistory.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Reports\Statistics.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Statistics.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Test\Form1.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Test\Form1.Designer.cs">
+      <DependentUpon>Form1.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\ProgramChip.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\ProgramChip.Designer.cs">
+      <DependentUpon>ProgramChip.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Site.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Site.Designer.cs">
+      <DependentUpon>Site.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Emplisseurs.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Emplisseurs.Designer.cs">
+      <DependentUpon>Emplisseurs.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Fabricants.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Fabricants.Designer.cs">
+      <DependentUpon>Fabricants.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Fabricant.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Fabricant.Designer.cs">
+      <DependentUpon>Fabricant.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Sites.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Sites.Designer.cs">
+      <DependentUpon>Sites.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Terminal.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Terminal.Designer.cs">
+      <DependentUpon>Terminal.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Terminaux.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Terminaux.Designer.cs">
+      <DependentUpon>Terminaux.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Test\BottlesHistoryToday.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Test\BottlesHistoryToday.Designer.cs">
+      <DependentUpon>BottlesHistoryToday.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Test\BottleHistory.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Test\BottleHistory.Designer.cs">
+      <DependentUpon>BottleHistory.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Test\GeneralStatistics.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Test\GeneralStatistics.Designer.cs">
+      <DependentUpon>GeneralStatistics.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\Test\TestConnection.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\Test\TestConnection.Designer.cs">
+      <DependentUpon>TestConnection.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\TypeBouteille.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\TypeBouteille.Designer.cs">
+      <DependentUpon>TypeBouteille.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\TypesBouteilles.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\TypesBouteilles.Designer.cs">
+      <DependentUpon>TypesBouteilles.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\RoleManagementForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\RoleManagementForm.Designer.cs">
+      <DependentUpon>RoleManagementForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\ResetPasswordDialog.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UserManagementForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\UserManagementForm.Designer.cs">
+      <DependentUpon>UserManagementForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\LoginForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\LoginForm.Designer.cs">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\MainForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\MainForm.Designer.cs">
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Auth\AppSession.cs" />
+    <Compile Include="Auth\AuthService.cs" />
+    <Compile Include="Auth\JwtService.cs" />
+    <Compile Include="Auth\JwtSettings.cs" />
+    <Compile Include="Auth\PasswordHasher.cs" />
+    <Compile Include="Auth\PermissionCodes.cs" />
+    <Compile Include="Auth\PermissionService.cs" />
+    <Compile Include="Auth\AuditService.cs" />
+    <Compile Include="Services\SessionService.cs" />
+    <Compile Include="Forms\ActiveSessionsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\ActiveSessionsForm.Designer.cs">
+      <DependentUpon>ActiveSessionsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Services\StatisticsService.cs" />
+    <Compile Include="Auth\SessionManager.cs" />
+    <Compile Include="Forms\AuditLogsForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\AuditLogsForm.Designer.cs">
+      <DependentUpon>AuditLogsForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Forms\StatisticsChartForm.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Forms\StatisticsChartForm.Designer.cs">
+      <DependentUpon>StatisticsChartForm.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Program.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <EmbeddedResource Include="Controls\Adresse.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Adresse.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\RechercheBouteille.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>RechercheBouteille.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Bouteille.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Bouteille.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Bouteilles.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Bouteilles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Bouteilles1.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Bouteilles1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\BottleForm.resx">
+      <DependentUpon>BottleForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\BottlesForm.resx">
+      <DependentUpon>BottlesForm.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Emplisseur.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Emplisseur.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Options.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Options.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\StatisticForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>StatisticForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Test\BottleCaracteristics.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>BottleCaracteristics.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\ReportForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ReportForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\BottlesHistory.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>BottlesHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Test\Etats\BottleHistory1.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BottleHistory1.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\LoginForm.resx">
+      <DependentUpon>LoginForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\licenses.licx" />
+    <EmbeddedResource Include="Reports\BottleHistory.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BottleHistory.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\BottleHistoryToday.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BottleHistoryToday.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Test\Etats\BottlesHistory.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BottlesHistory.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\BottlesHistory.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BottlesHistory.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Reports\Statistics.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>Statistics.cs</LastGenOutput>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Test\Form1.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Form1.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\ProgramChip.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>ProgramChip.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Site.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Site.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Emplisseurs.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Emplisseurs.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Fabricants.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Fabricants.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Fabricant.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Fabricant.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Sites.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Sites.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Terminal.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Terminal.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Terminaux.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>Terminaux.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Test\BottlesHistoryToday.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>BottlesHistoryToday.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Test\BottleHistory.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>BottleHistory.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Test\GeneralStatistics.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>GeneralStatistics.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Test\TestConnection.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TestConnection.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\TypeBouteille.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TypeBouteille.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\TypesBouteilles.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TypesBouteilles.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\MainForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>MainForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Forms\StatisticsChartForm.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>StatisticsChartForm.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.fr.resx">
+      <DependentUpon>Resources.resx</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.ar.resx">
+      <DependentUpon>Resources.resx</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\Test\Etats\BottleHistory.rpt">
+      <Generator>CrystalDecisions.VSDesigner.CodeGen.ReportCodeGenerator</Generator>
+      <LastGenOutput>BottleHistory.cs</LastGenOutput>
+    </EmbeddedResource>
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Resources.resx</DependentUpon>
+      <DesignTime>True</DesignTime>
+    </Compile>
+    <Compile Include="Localization\LanguageManager.cs" />
+    <None Include="packages.config" />
+    <None Include="Properties\Settings.settings">
+      <Generator>SettingsSingleFileGenerator</Generator>
+      <LastGenOutput>Settings.Designer.cs</LastGenOutput>
+    </None>
+    <Compile Include="Properties\Settings.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DependentUpon>Settings.settings</DependentUpon>
+      <DesignTimeSharedInput>True</DesignTimeSharedInput>
+    </Compile>
+    <Compile Include="Dialogs\Test\Etats\BottleHistory.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>BottleHistory.rpt</DependentUpon>
+      <SubType>Component</SubType>
+    </Compile>
+    <Compile Include="Utils\App.cs" />
+    <Compile Include="Utils\ReportTranslator.cs" />
+    <Compile Include="UI\AppTheme.cs" />
+    <Compile Include="UI\DialogStyler.cs" />
+    <Compile Include="UI\Controls\ModernButton.cs">
+      <SubType>Component</SubType>
+    </Compile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="App.config" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Hakim.GestionBouteille.Data\Hakim.GestionBouteille.Data.csproj">
+      <Project>{068844B5-40FA-4A0A-948C-2EF3FD778AC0}</Project>
+      <Name>Hakim.GestionBouteille.Data</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Hakim.GestionBouteille.Shared\Hakim.GestionBouteille.Shared.csproj">
+      <Project>{D09366C7-D377-43C7-8DD5-91E3A32C1644}</Project>
+      <Name>Hakim.GestionBouteille.Shared</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Hakim.Network\Hakim.Network.csproj">
+      <Project>{B6B4C8D3-BAB6-48DE-99B5-54FFB4AB3DA9}</Project>
+      <Name>Hakim.Network</Name>
+    </ProjectReference>
+    <ProjectReference Include="..\Hakim\Hakim.csproj">
+      <Project>{235A10FC-D76D-4B45-8DB7-B095FC4C976C}</Project>
+      <Name>Hakim %28Hakim\Hakim%29</Name>
+    </ProjectReference>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Hakim.GestionBouteille_TemporaryKey.pfx" />
+  </ItemGroup>
+  <ItemGroup>
+    <BootstrapperPackage Include="Microsoft.Net.Framework.2.0">
+      <Visible>False</Visible>
+      <ProductName>.NET Framework 2.0</ProductName>
+      <Install>true</Install>
+    </BootstrapperPackage>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="Resources\fond.jpg" />
+    <Content Include="Resources\logo.png">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </Content>
+  </ItemGroup>
+  <ItemGroup>
+    <Service Include="{967B4E0D-AD0C-4609-AB67-0FA40C0206D8}" />
+    <Service Include="{C0C07587-41A7-46C8-8FBD-3F9C8EBE2DDC}" />
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

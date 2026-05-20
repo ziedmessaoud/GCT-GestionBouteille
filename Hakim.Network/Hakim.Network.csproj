@@ -1,0 +1,142 @@
+﻿<Project DefaultTargets="Build" xmlns="http://schemas.microsoft.com/developer/msbuild/2003" ToolsVersion="Current">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <Platform Condition=" '$(Platform)' == '' ">AnyCPU</Platform>
+    <ProductVersion>8.0.50727</ProductVersion>
+    <SchemaVersion>2.0</SchemaVersion>
+    <ProjectGuid>{B6B4C8D3-BAB6-48DE-99B5-54FFB4AB3DA9}</ProjectGuid>
+    <OutputType>Library</OutputType>
+    <AppDesignerFolder>Properties</AppDesignerFolder>
+    <RootNamespace>Hakim.Network</RootNamespace>
+    <AssemblyName>Hakim.Network</AssemblyName>
+    <FileUpgradeFlags>
+    </FileUpgradeFlags>
+    <UpgradeBackupLocation>
+    </UpgradeBackupLocation>
+    <OldToolsVersion>2.0</OldToolsVersion>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Debug|AnyCPU' ">
+    <DebugSymbols>true</DebugSymbols>
+    <DebugType>full</DebugType>
+    <Optimize>false</Optimize>
+    <OutputPath>bin\Debug\</OutputPath>
+    <DefineConstants>DEBUG;TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)|$(Platform)' == 'Release|AnyCPU' ">
+    <DebugType>pdbonly</DebugType>
+    <Optimize>true</Optimize>
+    <OutputPath>bin\Release\</OutputPath>
+    <DefineConstants>TRACE</DefineConstants>
+    <ErrorReport>prompt</ErrorReport>
+    <WarningLevel>4</WarningLevel>
+  </PropertyGroup>
+  <ItemGroup>
+    <Reference Include="System" />
+    <Reference Include="System.Data" />
+    <Reference Include="System.Drawing" />
+    <Reference Include="System.Windows.Forms" />
+    <Reference Include="System.Xml" />
+  </ItemGroup>
+  <ItemGroup>
+    <Compile Include="ClientConnection.cs" />
+    <Compile Include="Connection.cs" />
+    <Compile Include="Controls\ConnectionControl.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\ConnectionControl.Designer.cs">
+      <DependentUpon>ConnectionControl.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Controls\TerminalList.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\TerminalList.Designer.cs">
+      <DependentUpon>TerminalList.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Conversion.cs" />
+    <Compile Include="Dialogs\GetAllTerminals.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\GetAllTerminals.Designer.cs">
+      <DependentUpon>GetAllTerminals.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\GetConnectedTerminals.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\GetConnectedTerminals.Designer.cs">
+      <DependentUpon>GetConnectedTerminals.cs</DependentUpon>
+    </Compile>
+    <Compile Include="Dialogs\TerminalDateTime.cs">
+      <SubType>Form</SubType>
+    </Compile>
+    <Compile Include="Dialogs\TerminalDateTime.Designer.cs">
+      <DependentUpon>TerminalDateTime.cs</DependentUpon>
+    </Compile>
+    <Compile Include="EndPointData.cs" />
+    <Compile Include="Enitities.cs" />
+    <Compile Include="IDataReceived.cs" />
+    <Compile Include="BaseServer.cs" />
+    <Compile Include="ServerConnection.cs" />
+    <Compile Include="ClientServer.cs" />
+    <Compile Include="Controls\TerminalMonitor.cs">
+      <SubType>UserControl</SubType>
+    </Compile>
+    <Compile Include="Controls\TerminalMonitor.Designer.cs">
+      <DependentUpon>TerminalMonitor.cs</DependentUpon>
+    </Compile>
+    <Compile Include="ConnectionData.cs" />
+    <Compile Include="Enums.cs" />
+    <Compile Include="Events.cs" />
+    <Compile Include="Properties\AssemblyInfo.cs" />
+    <Compile Include="Properties\Resources.Designer.cs">
+      <AutoGen>True</AutoGen>
+      <DesignTime>True</DesignTime>
+      <DependentUpon>Resources.resx</DependentUpon>
+    </Compile>
+    <Compile Include="BaseServers.cs" />
+    <Compile Include="SocketOperations.cs" />
+    <Compile Include="Terminal.cs" />
+    <Compile Include="TerminalConnection.cs" />
+    <Compile Include="TerminalServer.cs" />
+  </ItemGroup>
+  <ItemGroup>
+    <EmbeddedResource Include="Controls\ConnectionControl.resx">
+      <DependentUpon>ConnectionControl.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\TerminalList.resx">
+      <DependentUpon>TerminalList.cs</DependentUpon>
+      <SubType>Designer</SubType>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Controls\TerminalMonitor.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TerminalMonitor.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\GetAllTerminals.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>GetAllTerminals.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\GetConnectedTerminals.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>GetConnectedTerminals.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Dialogs\TerminalDateTime.resx">
+      <SubType>Designer</SubType>
+      <DependentUpon>TerminalDateTime.cs</DependentUpon>
+    </EmbeddedResource>
+    <EmbeddedResource Include="Properties\Resources.resx">
+      <SubType>Designer</SubType>
+      <Generator>ResXFileCodeGenerator</Generator>
+      <LastGenOutput>Resources.Designer.cs</LastGenOutput>
+    </EmbeddedResource>
+  </ItemGroup>
+  <Import Project="$(MSBuildBinPath)\Microsoft.CSharp.targets" />
+  <!-- To modify your build process, add your task inside one of the targets below and uncomment it. 
+       Other similar extension points exist, see Microsoft.Common.targets.
+  <Target Name="BeforeBuild">
+  </Target>
+  <Target Name="AfterBuild">
+  </Target>
+  -->
+</Project>

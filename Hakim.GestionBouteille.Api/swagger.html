@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>GestionBouteille API</title>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- Swagger CSS -->
+  <link rel="stylesheet" href="https://unpkg.com/swagger-ui-dist@5/swagger-ui.css">
+
+  <style>
+    body {
+      margin: 0;
+      background-color: #1f2a38;
+    }
+  </style>
+</head>
+
+<body>
+
+  <div id="swagger-ui"></div>
+
+  <!-- Swagger JS -->
+  <script src="https://unpkg.com/swagger-ui-dist@5/swagger-ui-bundle.js"></script>
+  <script src="https://unpkg.com/swagger-ui-dist@5/swagger-ui-standalone-preset.js"></script>
+
+  <script>
+    window.onload = function () {
+      SwaggerUIBundle({
+        url: window.location.origin + "/api/docs/spec.json",
+
+        dom_id: '#swagger-ui',
+
+        presets: [
+          SwaggerUIBundle.presets.apis,
+          SwaggerUIStandalonePreset
+        ],
+
+        layout: "StandaloneLayout",
+        validatorUrl: null,
+        persistAuthorization: true,
+
+        // Auto-prepend "Bearer " so the user can paste the raw token
+        requestInterceptor: function(request) {
+          var auth = request.headers['Authorization'];
+          if (auth && !auth.startsWith('Bearer ')) {
+            request.headers['Authorization'] = 'Bearer ' + auth;
+          }
+          return request;
+        }
+      });
+    };
+  </script>
+
+</body>
+</html>

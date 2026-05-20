@@ -1,0 +1,888 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <!-- 
+    Microsoft ResX Schema 
+    
+    Version 2.0
+    
+    The primary goals of this format is to allow a simple XML format 
+    that is mostly human readable. The generation and parsing of the 
+    various data types are done through the TypeConverter classes 
+    associated with the data types.
+    
+    Example:
+    
+    ... ado.net/XML headers & schema ...
+    <resheader name="resmimetype">text/microsoft-resx</resheader>
+    <resheader name="version">2.0</resheader>
+    <resheader name="reader">System.Resources.ResXResourceReader, System.Windows.Forms, ...</resheader>
+    <resheader name="writer">System.Resources.ResXResourceWriter, System.Windows.Forms, ...</resheader>
+    <data name="Name1"><value>this is my long string</value><comment>this is a comment</comment></data>
+    <data name="Color1" type="System.Drawing.Color, System.Drawing">Blue</data>
+    <data name="Bitmap1" mimetype="application/x-microsoft.net.object.binary.base64">
+        <value>[base64 mime encoded serialized .NET Framework object]</value>
+    </data>
+    <data name="Icon1" type="System.Drawing.Icon, System.Drawing" mimetype="application/x-microsoft.net.object.bytearray.base64">
+        <value>[base64 mime encoded string representing a byte array form of the .NET Framework object]</value>
+        <comment>This is a comment</comment>
+    </data>
+                
+    There are any number of "resheader" rows that contain simple 
+    name/value pairs.
+    
+    Each data row contains a name, and value. The row also contains a 
+    type or mimetype. Type corresponds to a .NET class that support 
+    text/value conversion through the TypeConverter architecture. 
+    Classes that don't support this are serialized and stored with the 
+    mimetype set.
+    
+    The mimetype is used for serialized objects, and tells the 
+    ResXResourceReader how to depersist the object. This is currently not 
+    extensible. For a given mimetype the value must be set accordingly:
+    
+    Note - application/x-microsoft.net.object.binary.base64 is the format 
+    that the ResXResourceWriter will generate, however the reader can 
+    read any of the formats listed below.
+    
+    mimetype: application/x-microsoft.net.object.binary.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Binary.BinaryFormatter
+            : and then encoded with base64 encoding.
+    
+    mimetype: application/x-microsoft.net.object.soap.base64
+    value   : The object must be serialized with 
+            : System.Runtime.Serialization.Formatters.Soap.SoapFormatter
+            : and then encoded with base64 encoding.
+
+    mimetype: application/x-microsoft.net.object.bytearray.base64
+    value   : The object must be serialized into a byte array 
+            : using a System.ComponentModel.TypeConverter
+            : and then encoded with base64 encoding.
+    -->
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:import namespace="http://www.w3.org/XML/1998/namespace" />
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="metadata">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" />
+              </xsd:sequence>
+              <xsd:attribute name="name" use="required" type="xsd:string" />
+              <xsd:attribute name="type" type="xsd:string" />
+              <xsd:attribute name="mimetype" type="xsd:string" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="assembly">
+            <xsd:complexType>
+              <xsd:attribute name="alias" type="xsd:string" />
+              <xsd:attribute name="name" type="xsd:string" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+                <xsd:element name="comment" type="xsd:string" minOccurs="0" msdata:Ordinal="2" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute name="type" type="xsd:string" msdata:Ordinal="3" />
+              <xsd:attribute name="mimetype" type="xsd:string" msdata:Ordinal="4" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <assembly alias="System.Windows.Forms" name="System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089" />
+  <data name="fond1" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\fond.jpg;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="Message_SelectFabricant" xml:space="preserve">
+    <value>Please choose a manufacturer  </value>
+  </data>
+  <data name="Terminal_IP" xml:space="preserve">
+    <value>IP</value>
+  </data>
+  <data name="Message_EnterDateMaintenance" xml:space="preserve">
+    <value>Please insert the maintenance date</value>
+  </data>
+  <data name="MessageEnter_SiteDernierRemplisseur" xml:space="preserve">
+    <value>Please insert the site of the last filler</value>
+  </data>
+  <data name="Message_EnterDateReprouve" xml:space="preserve">
+    <value>Please insert the rejecting date</value>
+  </data>
+  <data name="Operation_Outcomming" xml:space="preserve">
+    <value>Out comming</value>
+  </data>
+  <data name="Message_EnterName" xml:space="preserve">
+    <value>Please insert the name </value>
+  </data>
+  <data name="Operation_PaintingOut" xml:space="preserve">
+    <value>Painting Out</value>
+  </data>
+  <data name="Message_EnterPaintingPeriod" xml:space="preserve">
+    <value>Please insert the period of painting </value>
+  </data>
+  <data name="Message_FabricantBouteille" xml:space="preserve">
+    <value>No bottles for the selected manufacturer </value>
+  </data>
+  <data name="Exception_Fabricant_CodeExiste" xml:space="preserve">
+    <value>A manufacturer with the code '{0}' already exists</value>
+  </data>
+  <data name="Exception_Type_CodeExiste" xml:space="preserve">
+    <value>A bottle type with the code '{0}' already exists</value>
+  </data>
+  <data name="Message_IPNonValide" xml:space="preserve">
+    <value>The IP address is not valid </value>
+  </data>
+  <data name="Operation_RejectingIn" xml:space="preserve">
+    <value>Rejecting In</value>
+  </data>
+  <data name="Message_EnterEmplissuer" xml:space="preserve">
+    <value>Please insert the Filler</value>
+  </data>
+  <data name="Message_CritereDeRecherche" xml:space="preserve">
+    <value>Please choose the search criteria </value>
+  </data>
+  <data name="Operation_PaintingIn" xml:space="preserve">
+    <value>Painting In</value>
+  </data>
+  <data name="Message_ProgrammingStarted" xml:space="preserve">
+    <value>Programming Started</value>
+  </data>
+  <data name="MessageEnter_DernierRemplisseur" xml:space="preserve">
+    <value>Please insert the last filler</value>
+  </data>
+  <data name="Operation_MaintenanceOut" xml:space="preserve">
+    <value>Maintenance Out</value>
+  </data>
+  <data name="FormCaption_Site" xml:space="preserve">
+    <value>Site</value>
+  </data>
+  <data name="Exception_EnregistrementNonEffectue" xml:space="preserve">
+    <value>Programming error</value>
+  </data>
+  <data name="Exception_Option_CodeExiste" xml:space="preserve">
+    <value>The option with the emplisseur code '{0}' already exists </value>
+  </data>
+  <data name="FormCaption_Designation" xml:space="preserve">
+    <value>Designation</value>
+  </data>
+  <data name="Exception_FabricantNonTrouve" xml:space="preserve">
+    <value>The manufacturer does not exist</value>
+  </data>
+  <data name="Operation_ReplacementIn" xml:space="preserve">
+    <value>Replacement In</value>
+  </data>
+  <data name="Message_DateInvalide" xml:space="preserve">
+    <value>Invalid date </value>
+  </data>
+  <data name="Message_EnterMinPressure" xml:space="preserve">
+    <value>Please insert the minimal pressure </value>
+  </data>
+  <data name="Operation_PressureTest" xml:space="preserve">
+    <value>Pressure test</value>
+  </data>
+  <data name="Message_SelectType" xml:space="preserve">
+    <value>Please choose a type  </value>
+  </data>
+  <data name="Operation_MaintenanceIn" xml:space="preserve">
+    <value>Maintenance In</value>
+  </data>
+  <data name="Message_EnterRejectingPeriod" xml:space="preserve">
+    <value>Please insert the period of rejecting</value>
+  </data>
+  <data name="Exception_BouteilleNonTrouve" xml:space="preserve">
+    <value>The bottle does not exist</value>
+  </data>
+  <data name="Message_EnterDateReprouveAnterieure" xml:space="preserve">
+    <value>Please insert the previous rejecting date</value>
+  </data>
+  <data name="Exception_SaveError" xml:space="preserve">
+    <value>Save error</value>
+  </data>
+  <data name="Message_EnterUidTag" xml:space="preserve">
+    <value>Please insert the UidTag</value>
+  </data>
+  <data name="Exception_EmplisseurNonTrouve" xml:space="preserve">
+    <value>The owner does not exist</value>
+  </data>
+  <data name="Message_CheckCode" xml:space="preserve">
+    <value>Please verify the code (Value should be between 1 and 255) </value>
+  </data>
+  <data name="Exception_TerminalNonTrouve" xml:space="preserve">
+    <value>The terminal does not exist</value>
+  </data>
+  <data name="Terminal_Heure" xml:space="preserve">
+    <value>Time</value>
+  </data>
+  <data name="Exception_Terminal_IPExiste" xml:space="preserve">
+    <value>A terminal with the IP address '{0}' already exists</value>
+  </data>
+  <data name="FormCaption_ModifierSite" xml:space="preserve">
+    <value>Update a site</value>
+  </data>
+  <data name="Message_EnterVille" xml:space="preserve">
+    <value>Please insert the city  </value>
+  </data>
+  <data name="Operation_Incomming" xml:space="preserve">
+    <value>In comming</value>
+  </data>
+  <data name="Operation_ReplacementOut" xml:space="preserve">
+    <value>Replacement Out</value>
+  </data>
+  <data name="Message_EnterTare" xml:space="preserve">
+    <value>Please insert the weight</value>
+  </data>
+  <data name="FormCaption_BottleType" xml:space="preserve">
+    <value>Bottle type</value>
+  </data>
+  <data name="FormCaption_ModifierOption" xml:space="preserve">
+    <value>Update an option</value>
+  </data>
+  <data name="Terminal_Date" xml:space="preserve">
+    <value>Date</value>
+  </data>
+  <data name="Message_EnterPort" xml:space="preserve">
+    <value>Please insert the port</value>
+  </data>
+  <data name="ToolStrips_Data" xml:space="preserve">
+    <value>Data</value>
+  </data>
+  <data name="Message_EnterTel" xml:space="preserve">
+    <value>Please insert the telephone number </value>
+  </data>
+  <data name="Message_EnterReplacementPeriod" xml:space="preserve">
+    <value>Please insert the period of replacement</value>
+  </data>
+  <data name="Message_NoSearchresult" xml:space="preserve">
+    <value>No search result</value>
+  </data>
+  <data name="FormCaption_AjouterEmplisseur" xml:space="preserve">
+    <value>Add a new Filler</value>
+  </data>
+  <data name="FormCaption_FillerName" xml:space="preserve">
+    <value>Filler name</value>
+  </data>
+  <data name="Message_SelectCountry" xml:space="preserve">
+    <value>Please choose a country  </value>
+  </data>
+  <data name="FormCaption_ModifierType" xml:space="preserve">
+    <value>Update a type</value>
+  </data>
+  <data name="Message_EnterMaintenancePeriod" xml:space="preserve">
+    <value>Please insert the period of maintenance </value>
+  </data>
+  <data name="Message_EnterDatePeinture" xml:space="preserve">
+    <value>Please insert the painting date</value>
+  </data>
+  <data name="ToolStrips_Statistics" xml:space="preserve">
+    <value>Statistics</value>
+  </data>
+  <data name="Message_SelectSite" xml:space="preserve">
+    <value>Please choose a site  </value>
+  </data>
+  <data name="FormCaption_FillerCode" xml:space="preserve">
+    <value>Filler code</value>
+  </data>
+  <data name="Message_ValeurVide" xml:space="preserve">
+    <value>Please verify the IP address</value>
+  </data>
+  <data name="Exception_SiteNonTrouve" xml:space="preserve">
+    <value>The site does not exist</value>
+  </data>
+  <data name="FormCaption_AjouterSite" xml:space="preserve">
+    <value>Add a new site</value>
+  </data>
+  <data name="Exception_Bottle_UidTagExiste" xml:space="preserve">
+    <value> UidTag{0} already exists</value>
+  </data>
+  <data name="Message_EnterDatePeintureAnterieure" xml:space="preserve">
+    <value>Please insert the previous painting date</value>
+  </data>
+  <data name="Exception_TypeBouteilleNonTrouve" xml:space="preserve">
+    <value>The bottle type does not exist</value>
+  </data>
+  <data name="Operation_RejectingOut" xml:space="preserve">
+    <value>Rejecting Out</value>
+  </data>
+  <data name="FormCaption_AjouterOption" xml:space="preserve">
+    <value>Add a new option</value>
+  </data>
+  <data name="FormCaption_ModifierBouteille" xml:space="preserve">
+    <value>Update a bottle  </value>
+  </data>
+  <data name="Message_EnterMaxPressure" xml:space="preserve">
+    <value>Please insert the maximal pressure </value>
+  </data>
+  <data name="Exception_Terminal_CodeIPExiste" xml:space="preserve">
+    <value>A terminal with the code '{0}' and the  IP address '{1}' already exists</value>
+  </data>
+  <data name="FormCaption_FillerDesignation" xml:space="preserve">
+    <value>Filler designation</value>
+  </data>
+  <data name="FormCaption_AjouterBouteille" xml:space="preserve">
+    <value>Add a new  bottle</value>
+  </data>
+  <data name="Exception_Emplisseur_CodeExiste" xml:space="preserve">
+    <value>An owner with the code '{0}' already exists</value>
+  </data>
+  <data name="Message_TypeBouteille" xml:space="preserve">
+    <value>The bottle type does not exist</value>
+  </data>
+  <data name="FormCaption_AjouterFabricant" xml:space="preserve">
+    <value>Add a new manufacturer</value>
+  </data>
+  <data name="Terminal_Port" xml:space="preserve">
+    <value>Port</value>
+  </data>
+  <data name="FormCaption_AjouterType" xml:space="preserve">
+    <value>Add a new type</value>
+  </data>
+  <data name="FormCaption_ModifierEmplisseur" xml:space="preserve">
+    <value>Update an filler</value>
+  </data>
+  <data name="Message_EnterDateMaintenanceAnterieure" xml:space="preserve">
+    <value>Please insert the previous maintenance date</value>
+  </data>
+  <data name="Message_EnterDateFabrication" xml:space="preserve">
+    <value>Please insert the manufacturing date</value>
+  </data>
+  <data name="Message_EnterAdresseIP" xml:space="preserve">
+    <value>Please insert the IP address </value>
+  </data>
+  <data name="Message_EnterDateRemplacementRobinetAnterieure" xml:space="preserve">
+    <value>Please insert the previous replacement date</value>
+  </data>
+  <data name="Message_FabricantInexistant" xml:space="preserve">
+    <value>The manufacturer does not exist</value>
+  </data>
+  <data name="Message_EnterDateRemplacementRobinet" xml:space="preserve">
+    <value>Please insert the replacement date</value>
+  </data>
+  <data name="Message_DateFabricationPlusGrandsToday" xml:space="preserve">
+    <value>The manufacturing date cannot be in the future</value>
+  </data>
+  <data name="Message_DeleteRecord" xml:space="preserve">
+    <value>Do you really want to delete '{0}'?</value>
+  </data>
+  <data name="FormCaption_AjouterTerminal" xml:space="preserve">
+    <value>Add a new terminal</value>
+  </data>
+  <data name="Exception_EnregistrementEffectue" xml:space="preserve">
+    <value>Chip successfully programmed</value>
+  </data>
+  <data name="Exception_Site_CodeExiste" xml:space="preserve">
+    <value>A site with the  code '{0}' already exists</value>
+  </data>
+  <data name="FormCaption_Filler" xml:space="preserve">
+    <value>Filler</value>
+  </data>
+  <data name="Message_DateReprouveIncorrect" xml:space="preserve">
+    <value>Please verify the rejecting date</value>
+  </data>
+  <data name="Message_EnterCode" xml:space="preserve">
+    <value>Please insert the code</value>
+  </data>
+  <data name="Operation_Filling" xml:space="preserve">
+    <value>Filling</value>
+  </data>
+  <data name="Message_EnterAdresse" xml:space="preserve">
+    <value>Please insert the address </value>
+  </data>
+  <data name="FormCaption_ModifierFabricant" xml:space="preserve">
+    <value>Update a manufacturer</value>
+  </data>
+  <data name="Message_DateFabricationIncorrect" xml:space="preserve">
+    <value>Please  verify the  manufacturing date</value>
+  </data>
+  <data name="FormCaption_Quit" xml:space="preserve">
+    <value>Do you really want to quit the application?</value>
+  </data>
+  <data name="Message_DateReprouvePlusGrandsDateFabrication" xml:space="preserve">
+    <value>The rejecting date should be greater than then manufacturing date</value>
+  </data>
+  <data name="Message_CaracteristiquesBouteille" xml:space="preserve">
+    <value>Characteristics of the bottles do not exist</value>
+  </data>
+  <data name="Message_EnterFax" xml:space="preserve">
+    <value>Please insert the fax</value>
+  </data>
+  <data name="Exception_Terminal_CodeExiste" xml:space="preserve">
+    <value>A terminal with the code '{0}' already exists  </value>
+  </data>
+  <data name="FormCaption_Manufacturer" xml:space="preserve">
+    <value>Manufacturer</value>
+  </data>
+  <data name="FormCaption_ModifierTerminal" xml:space="preserve">
+    <value>Update a terminal</value>
+  </data>
+  <data name="fond" type="System.Resources.ResXFileRef, System.Windows.Forms">
+    <value>..\Resources\fond.jpg;System.Drawing.Bitmap, System.Drawing, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b03f5f7f11d50a3a</value>
+  </data>
+  <data name="FormCaption_Owner" xml:space="preserve">
+    <value>Filler</value>
+  </data>
+  <data name="FormCaption_FillingDate" xml:space="preserve">
+    <value> filling date</value>
+  </data>
+  <data name="FormCaption_PaintingDate" xml:space="preserve">
+    <value> Painting date</value>
+  </data>
+  <data name="FormCaption_RejectingDate" xml:space="preserve">
+    <value>Rejecting date</value>
+  </data>
+  <data name="FormCaption_MaintenanceDate" xml:space="preserve">
+    <value>Maintenance date</value>
+  </data>
+  <data name="FormCaption_ReplacementDate" xml:space="preserve">
+    <value>Replacement date</value>
+  </data>
+  <data name="Message_FinalDateBeGreaterInitialDate" xml:space="preserve">
+    <value>The final date should be greater than then begin date</value>
+  </data>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- LOGIN FORM                                          -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Login_Title" xml:space="preserve">
+    <value>Gas Cylinder Management</value>
+  </data>
+  <data name="Login_Subtitle" xml:space="preserve">
+    <value>Sign in to your account</value>
+  </data>
+  <data name="Login_Username" xml:space="preserve">
+    <value>Username</value>
+  </data>
+  <data name="Login_Password" xml:space="preserve">
+    <value>Password</value>
+  </data>
+  <data name="Login_Button" xml:space="preserve">
+    <value>Login</value>
+  </data>
+  <data name="Login_SigningIn" xml:space="preserve">
+    <value>Signing in…</value>
+  </data>
+  <data name="Login_EnterCredentials" xml:space="preserve">
+    <value>Please enter your username and password.</value>
+  </data>
+  <data name="Login_Failed" xml:space="preserve">
+    <value>Login Failed</value>
+  </data>
+  <data name="Login_RememberMe" xml:space="preserve">
+    <value>Remember me</value>
+  </data>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- DASHBOARD KPI CARDS                                 -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Dashboard_TotalBottles" xml:space="preserve">
+    <value>Total Bottles</value>
+  </data>
+  <data name="Dashboard_TodaysScans" xml:space="preserve">
+    <value>Today's Scans</value>
+  </data>
+  <data name="Dashboard_InMaintenance" xml:space="preserve">
+    <value>In Maintenance</value>
+  </data>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- QUICK ACTION TILES                                  -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Tile_Entry" xml:space="preserve">
+    <value>Entry</value>
+  </data>
+  <data name="Tile_Exit" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+  <data name="Tile_Filling" xml:space="preserve">
+    <value>Filling</value>
+  </data>
+  <data name="Tile_Maintenance" xml:space="preserve">
+    <value>Maintenance</value>
+  </data>
+  <data name="Tile_Painting" xml:space="preserve">
+    <value>Painting</value>
+  </data>
+  <data name="Tile_Replacement" xml:space="preserve">
+    <value>Replacement</value>
+  </data>
+  <data name="Tile_Rejection" xml:space="preserve">
+    <value>Rejection</value>
+  </data>
+  <data name="Tile_PressureTest" xml:space="preserve">
+    <value>Pressure Test</value>
+  </data>
+  <data name="Tile_Statistics" xml:space="preserve">
+    <value>Statistics</value>
+  </data>
+  <data name="Tile_Traceability" xml:space="preserve">
+    <value>Traceability</value>
+  </data>
+  <data name="Tile_ProgramBottle" xml:space="preserve">
+    <value>Program Bottle</value>
+  </data>
+  <data name="Tile_Reports" xml:space="preserve">
+    <value>Reports</value>
+  </data>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- NAVIGATION SIDEBAR                                  -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Nav_Dashboard" xml:space="preserve">
+    <value>Dashboard</value>
+  </data>
+  <data name="Nav_Administration" xml:space="preserve">
+    <value>ADMINISTRATION</value>
+  </data>
+  <data name="Nav_ManageUsers" xml:space="preserve">
+    <value>Manage Users</value>
+  </data>
+  <data name="Nav_ManageRoles" xml:space="preserve">
+    <value>Manage Roles</value>
+  </data>
+  <data name="Nav_AuditLogs" xml:space="preserve">
+    <value>Audit Logs</value>
+  </data>
+  <data name="Nav_DataManagement" xml:space="preserve">
+    <value>DATA MANAGEMENT</value>
+  </data>
+  <data name="Nav_Manufacturers" xml:space="preserve">
+    <value>Manufacturers</value>
+  </data>
+  <data name="Nav_Fillers" xml:space="preserve">
+    <value>Fillers</value>
+  </data>
+  <data name="Nav_Sites" xml:space="preserve">
+    <value>Sites</value>
+  </data>
+  <data name="Nav_BottleTypes" xml:space="preserve">
+    <value>Bottle Types</value>
+  </data>
+  <data name="Nav_Terminals" xml:space="preserve">
+    <value>Terminals</value>
+  </data>
+  <data name="Nav_Options" xml:space="preserve">
+    <value>Options</value>
+  </data>
+  <data name="Nav_TerminalsGroup" xml:space="preserve">
+    <value>TERMINALS</value>
+  </data>
+  <data name="Nav_TerminalDateTime" xml:space="preserve">
+    <value>Terminal Date/Time</value>
+  </data>
+  <data name="Nav_GetAllTerminals" xml:space="preserve">
+    <value>Get All Terminals</value>
+  </data>
+  <data name="Nav_ConnectedTerminals" xml:space="preserve">
+    <value>Connected Terminals</value>
+  </data>
+  <data name="Nav_Reading" xml:space="preserve">
+    <value>READING</value>
+  </data>
+  <data name="Nav_AllData" xml:space="preserve">
+    <value>All Data</value>
+  </data>
+  <data name="Nav_Statistics" xml:space="preserve">
+    <value>STATISTICS</value>
+  </data>
+  <data name="Nav_All" xml:space="preserve">
+    <value>All</value>
+  </data>
+  <data name="Nav_Incoming" xml:space="preserve">
+    <value>Incoming</value>
+  </data>
+  <data name="Nav_Outcoming" xml:space="preserve">
+    <value>Outcoming</value>
+  </data>
+  <data name="Nav_Program" xml:space="preserve">
+    <value>PROGRAM</value>
+  </data>
+  <data name="Nav_ProgramBottle" xml:space="preserve">
+    <value>Program Bottle</value>
+  </data>
+  <data name="Nav_ProgrammedBottles" xml:space="preserve">
+    <value>Programmed Bottles</value>
+  </data>
+  <data name="Nav_ReportsGroup" xml:space="preserve">
+    <value>REPORTS</value>
+  </data>
+  <data name="Nav_BottleHistory" xml:space="preserve">
+    <value>Bottle History</value>
+  </data>
+  <data name="Nav_SingleBottle" xml:space="preserve">
+    <value>Single Bottle</value>
+  </data>
+  <data name="Nav_TodaysOperations" xml:space="preserve">
+    <value>Today's Operations</value>
+  </data>
+  <data name="Nav_StatisticsReport" xml:space="preserve">
+    <value>Statistics Report</value>
+  </data>
+  <data name="Nav_TraceabilityGraphic" xml:space="preserve">
+    <value>Traceability Graphic</value>
+  </data>
+  <data name="Nav_Exit" xml:space="preserve">
+    <value>Exit</value>
+  </data>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- PATENT CARD                                         -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Patent_Title" xml:space="preserve">
+    <value>RFID Gas Cylinder Traceability System</value>
+  </data>
+  <data name="Patent_Description" xml:space="preserve">
+    <value>Patented RFID solution designed for metallic environments — enables real-time tracking and full lifecycle management of industrial gas cylinders.</value>
+  </data>
+  <data name="Patent_Copyright" xml:space="preserve">
+    <value>© 2024 Hakim Technologie — All rights reserved</value>
+  </data>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- DIALOG LABELS / BUTTONS                             -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Btn_Annuler" xml:space="preserve">
+    <value>Cancel</value>
+  </data>
+  <data name="Label_DateFabrication" xml:space="preserve">
+    <value>Manufacturing date</value>
+  </data>
+  <data name="Label_Tare" xml:space="preserve">
+    <value>Tare</value>
+  </data>
+  <data name="Label_IPParametres" xml:space="preserve">
+    <value>IP Parameters</value>
+  </data>
+  <data name="Label_GereParServeur" xml:space="preserve">
+    <value>Manage by server</value>
+  </data>
+  <data name="Label_IPAdresse" xml:space="preserve">
+    <value>IP address</value>
+  </data>
+  <data name="Label_BottleData" xml:space="preserve">
+    <value>Bottle data</value>
+  </data>
+  <data name="Label_Bouteille" xml:space="preserve">
+    <value>Bottle</value>
+  </data>
+  <data name="Label_Weight" xml:space="preserve">
+    <value>Weight</value>
+  </data>
+  <data name="Label_Pression" xml:space="preserve">
+    <value>Pressure</value>
+  </data>
+  <data name="Label_Min" xml:space="preserve">
+    <value>Min</value>
+  </data>
+  <data name="Label_Max" xml:space="preserve">
+    <value>Max</value>
+  </data>
+  <data name="Label_Nom" xml:space="preserve">
+    <value>Name</value>
+  </data>
+  <data name="Label_DernierEmplisseur" xml:space="preserve">
+    <value>Last filler</value>
+  </data>
+  <data name="Label_Previous" xml:space="preserve">
+    <value>Previous</value>
+  </data>
+  <data name="Label_Next" xml:space="preserve">
+    <value>Next</value>
+  </data>
+  <data name="Label_ControlResult" xml:space="preserve">
+    <value>Control result</value>
+  </data>
+
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- BOUTONS COMMUNS                                     -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Btn_Save" xml:space="preserve"><value>Save</value></data>
+  <data name="Btn_Close" xml:space="preserve"><value>Close</value></data>
+  <data name="Btn_Delete" xml:space="preserve"><value>Delete</value></data>
+  <data name="Btn_Add" xml:space="preserve"><value>Add</value></data>
+  <data name="Btn_Modify" xml:space="preserve"><value>Modify</value></data>
+  <data name="Btn_Search" xml:space="preserve"><value>Search</value></data>
+  <data name="Btn_Print" xml:space="preserve"><value>Print</value></data>
+  <!-- ═══════════════════════════════════════════════════ -->
+  <!-- LIBELLÉS SUPPLÉMENTAIRES                           -->
+  <!-- ═══════════════════════════════════════════════════ -->
+  <data name="Label_Years" xml:space="preserve"><value>years</value></data>
+  <data name="Label_ReplacementCadence" xml:space="preserve"><value>Replacement cadence</value></data>
+  <data name="Label_MaintenanceCadence" xml:space="preserve"><value>Maintenance cadence</value></data>
+  <data name="Label_PaintingCadence" xml:space="preserve"><value>Painting cadence</value></data>
+  <data name="Label_RejectingCadence" xml:space="preserve"><value>Rejecting cadence</value></data>
+  <data name="Label_UpdateWeight" xml:space="preserve"><value>Update weight</value></data>
+  <data name="Label_DefaultSite" xml:space="preserve"><value>Default site</value></data>
+  <data name="Label_DefaultManufacturer" xml:space="preserve"><value>Default manufacturer</value></data>
+  <data name="Label_BottlesHistory" xml:space="preserve"><value>Bottles History</value></data>
+  <data name="Label_Period" xml:space="preserve"><value>Period</value></data>
+  <data name="Label_FinalDate" xml:space="preserve"><value>Final date</value></data>
+  <data name="Label_BeginDate" xml:space="preserve"><value>Begin date</value></data>
+  <data name="Label_SearchBy" xml:space="preserve"><value>Search by</value></data>
+  <data name="Label_BySite" xml:space="preserve"><value>By site</value></data>
+  <data name="Label_ByOperation" xml:space="preserve"><value>By operation</value></data>
+  <data name="Label_ByManufacturer" xml:space="preserve"><value>By manufacturer</value></data>
+  <data name="Label_ByType" xml:space="preserve"><value>By type</value></data>
+  <data name="Label_ProgrammedBottles" xml:space="preserve"><value>Programmed Bottles</value></data>
+  <data name="Label_Bottles" xml:space="preserve"><value>Bottles</value></data>
+  <data name="Label_Fillers" xml:space="preserve"><value>Fillers</value></data>
+  <data name="Label_Manufacturers" xml:space="preserve"><value>Manufacturers</value></data>
+  <data name="Label_Terminals" xml:space="preserve"><value>Terminals</value></data>
+  <data name="Label_BottleTypes" xml:space="preserve"><value>Bottle Types</value></data>
+  <data name="Label_ProgramChip" xml:space="preserve"><value>Program Chip</value></data>
+  <data name="Label_CurrentWeight" xml:space="preserve"><value>Current Weight</value></data>
+  <data name="Label_Rejecting" xml:space="preserve"><value>Rejecting</value></data>
+  <data name="Label_Maintenance" xml:space="preserve"><value>Maintenance</value></data>
+  <data name="Label_Replacement" xml:space="preserve"><value>Replacement</value></data>
+  <data name="Label_Painting" xml:space="preserve"><value>Painting</value></data>
+  <data name="Label_Filling" xml:space="preserve"><value>Filling</value></data>
+  <data name="Label_PressureTest" xml:space="preserve"><value>Pressure test</value></data>
+  <data name="Label_PrintTitle" xml:space="preserve"><value>Print</value></data>
+  <data name="Label_Options" xml:space="preserve"><value>Options</value></data>
+  <data name="Label_Configuration" xml:space="preserve"><value>Configuration</value></data>
+  <data name="Label_DisplayAll" xml:space="preserve"><value>Display all</value></data>
+  <data name="Label_SearchGroup" xml:space="preserve"><value>Search</value></data>
+  <data name="Admin_UserManagement" xml:space="preserve"><value>User Management</value></data>
+  <data name="Admin_CreateNewUser" xml:space="preserve"><value>Create New User</value></data>
+  <data name="Admin_Username" xml:space="preserve"><value>Username</value></data>
+  <data name="Admin_Password" xml:space="preserve"><value>Password</value></data>
+  <data name="Admin_Role" xml:space="preserve"><value>Role</value></data>
+  <data name="Admin_SelectRole" xml:space="preserve"><value>Select role...</value></data>
+  <data name="Admin_CreateUser" xml:space="preserve"><value>Create User</value></data>
+  <data name="Admin_ExistingUsers" xml:space="preserve"><value>Existing Users</value></data>
+  <data name="Admin_DeleteUser" xml:space="preserve"><value>Delete User</value></data>
+  <data name="Admin_ResetPassword" xml:space="preserve"><value>Reset Password</value></data>
+  <data name="Admin_Refresh" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Admin_LockedAccounts" xml:space="preserve"><value>Locked Accounts (brute force)</value></data>
+  <data name="Admin_Unlock" xml:space="preserve"><value>Unlock</value></data>
+  <data name="Admin_ColAttempts" xml:space="preserve"><value>Attempts</value></data>
+  <data name="Admin_ColLastAttempt" xml:space="preserve"><value>Last attempt</value></data>
+  <data name="Admin_ColMinLocked" xml:space="preserve"><value>Min. locked</value></data>
+  <data name="Admin_ColUnlockAt" xml:space="preserve"><value>Unlock at</value></data>
+  <data name="Admin_RoleManagement" xml:space="preserve"><value>Role Management</value></data>
+  <data name="Admin_Roles" xml:space="preserve"><value>Roles</value></data>
+  <data name="Admin_NewRoleName" xml:space="preserve"><value>New role name...</value></data>
+  <data name="Admin_AddRole" xml:space="preserve"><value>+ Add Role</value></data>
+  <data name="Admin_DeleteSelectedRole" xml:space="preserve"><value>Delete Selected Role</value></data>
+  <data name="Admin_PermissionsForRole" xml:space="preserve"><value>Permissions for selected role</value></data>
+  <data name="Admin_SavePermissions" xml:space="preserve"><value>Save Permissions</value></data>
+  <data name="Admin_AuditLogs" xml:space="preserve"><value>Audit Logs</value></data>
+  <data name="Admin_Filter" xml:space="preserve"><value>Filter</value></data>
+  <data name="Admin_From" xml:space="preserve"><value>From</value></data>
+  <data name="Admin_To" xml:space="preserve"><value>To</value></data>
+  <data name="Admin_Clear" xml:space="preserve"><value>Clear</value></data>
+  <data name="Admin_ExportCsv" xml:space="preserve"><value>Export Excel (CSV)</value></data>
+  <data name="Admin_AllUsers" xml:space="preserve"><value>All users...</value></data>
+  <data name="Audit_ColUser" xml:space="preserve"><value>User</value></data>
+  <data name="Audit_ColAction" xml:space="preserve"><value>Action</value></data>
+  <data name="Audit_ColModule" xml:space="preserve"><value>Module</value></data>
+  <data name="Audit_ColDescription" xml:space="preserve"><value>Description</value></data>
+  <data name="Audit_ColDateTime" xml:space="preserve"><value>Date / Time</value></data>
+  <data name="Audit_NoDataExport" xml:space="preserve"><value>No data to export.</value></data>
+  <data name="Audit_SaveExportTitle" xml:space="preserve"><value>Save Excel Export</value></data>
+  <data name="Audit_ExportDone" xml:space="preserve"><value>{0} rows exported. Open file?</value></data>
+  <data name="Audit_ExportDoneTitle" xml:space="preserve"><value>Export complete</value></data>
+  <data name="Audit_NoDataPrint" xml:space="preserve"><value>No data to print.</value></data>
+  <data name="Audit_PrintTitle" xml:space="preserve"><value>Print</value></data>
+  <data name="Audit_PrintPreviewTitle" xml:space="preserve"><value>Print preview — Audit Logs</value></data>
+  <data name="Audit_PrintHeader" xml:space="preserve"><value>Audit Logs</value></data>
+  <data name="Audit_CsvHeader" xml:space="preserve"><value>"Date/Time","User","Action","Module","Description"</value></data>
+  <data name="Search_ColManufacturer" xml:space="preserve"><value>Manufacturer</value></data>
+  <data name="Search_ColType" xml:space="preserve"><value>Type</value></data>
+  <data name="Label_BottleHistory" xml:space="preserve"><value>Bottle History</value></data>
+  <data name="Label_BottlesHistoryToday" xml:space="preserve"><value>Bottles History Today</value></data>
+  <data name="Label_BottleCaracteristics" xml:space="preserve"><value>Bottle Characteristics</value></data>
+  <data name="Label_Statistics" xml:space="preserve"><value>Statistics</value></data>
+  <data name="Label_Operation" xml:space="preserve"><value>Operation</value></data>
+  <data name="Label_BottleType" xml:space="preserve"><value>Bottle type</value></data>
+  <data name="Label_Owner" xml:space="preserve"><value>Owner</value></data>
+  <data name="Label_UidTag" xml:space="preserve"><value>UidTag</value></data>
+  <data name="Dashboard_QuickActions" xml:space="preserve"><value>Quick Actions</value></data>
+  <data name="Report_StatisticsTitle" xml:space="preserve"><value>Bottles by type and site</value></data>
+  <data name="Report_BottlesHistoryTitle" xml:space="preserve"><value>Bottles History</value></data>
+  <data name="Report_BottleHistoryTitle" xml:space="preserve"><value>Bottle History</value></data>
+  <data name="Report_BottleHistoryTodayTitle" xml:space="preserve"><value>Today's Operations</value></data>
+  <data name="Report_ColType" xml:space="preserve"><value>Type</value></data>
+  <data name="Report_ColSite" xml:space="preserve"><value>Site</value></data>
+  <data name="Report_ColQuantity" xml:space="preserve"><value>Quantity</value></data>
+  <data name="Report_ColDate" xml:space="preserve"><value>Date</value></data>
+  <data name="Report_ColOperation" xml:space="preserve"><value>Operation</value></data>
+  <data name="Report_ColManufacturer" xml:space="preserve"><value>Manufacturer</value></data>
+  <data name="Report_ColSerialNumber" xml:space="preserve"><value>Serial number</value></data>
+  <data name="Nav_ActiveSessions" xml:space="preserve"><value>Active Sessions</value></data>
+  <data name="ActiveSessions_Title" xml:space="preserve"><value>Active Sessions</value></data>
+  <data name="ActiveSessions_Subtitle" xml:space="preserve"><value>Users currently connected — auto-refresh every 30s</value></data>
+  <data name="ActiveSessions_ForceLogout" xml:space="preserve"><value>Force Logout</value></data>
+  <data name="ActiveSessions_ColUser" xml:space="preserve"><value>User</value></data>
+  <data name="ActiveSessions_ColLogin" xml:space="preserve"><value>Login</value></data>
+  <data name="ActiveSessions_ColLastActivity" xml:space="preserve"><value>Last Activity</value></data>
+  <data name="ActiveSessions_ColIdle" xml:space="preserve"><value>Idle (min)</value></data>
+  <data name="ActiveSessions_ColMachine" xml:space="preserve"><value>Machine</value></data>
+  <data name="ActiveSessions_CannotLogoutSelf" xml:space="preserve"><value>You cannot disconnect your own session.</value></data>
+  <data name="ActiveSessions_NotAuthorized" xml:space="preserve"><value>Not authorized</value></data>
+  <data name="ActiveSessions_ConfirmLogout" xml:space="preserve"><value>Force disconnect &apos;{0}&apos;?</value></data>
+  <data name="ActiveSessions_Confirm" xml:space="preserve"><value>Confirm</value></data>
+  <data name="ForceLogout_Title" xml:space="preserve"><value>Session Terminated</value></data>
+  <data name="ForceLogout_Message" xml:space="preserve"><value>An administrator has terminated your session. You have been disconnected.</value></data>
+  <data name="Nav_StatisticsChart" xml:space="preserve"><value>Statistics Charts</value></data>
+  <data name="Chart_TabByOperation" xml:space="preserve"><value>By Operation</value></data>
+  <data name="Chart_TabByDay" xml:space="preserve"><value>Over Time</value></data>
+  <data name="Chart_From" xml:space="preserve"><value>From</value></data>
+  <data name="Chart_To" xml:space="preserve"><value>To</value></data>
+  <data name="Chart_Days" xml:space="preserve"><value>Last N days:</value></data>
+  <data name="Chart_Refresh" xml:space="preserve"><value>Refresh</value></data>
+  <data name="Chart_NoData" xml:space="preserve"><value>No data for the selected period.</value></data>
+  <data name="Chart_AxisCount" xml:space="preserve"><value>Count</value></data>
+  <!-- Audit ActionType translations -->
+  <data name="Action_VIEW" xml:space="preserve"><value>View</value></data>
+  <data name="Action_CREATE" xml:space="preserve"><value>Create</value></data>
+  <data name="Action_UPDATE" xml:space="preserve"><value>Update</value></data>
+  <data name="Action_DELETE" xml:space="preserve"><value>Delete</value></data>
+  <data name="Action_LOGIN" xml:space="preserve"><value>Login</value></data>
+  <data name="Action_LOGOUT" xml:space="preserve"><value>Logout</value></data>
+  <data name="Action_FORCE_LOGOUT" xml:space="preserve"><value>Force Logout</value></data>
+  <data name="Action_EXPORT" xml:space="preserve"><value>Export</value></data>
+  <data name="Action_PRINT" xml:space="preserve"><value>Print</value></data>
+  <data name="Action_UNLOCK" xml:space="preserve"><value>Unlock</value></data>
+  <!-- Audit Module translations -->
+  <data name="Module_Fillers" xml:space="preserve"><value>Fillers</value></data>
+  <data name="Module_Manufacturers" xml:space="preserve"><value>Manufacturers</value></data>
+  <data name="Module_Options" xml:space="preserve"><value>Options</value></data>
+  <data name="Module_Sites" xml:space="preserve"><value>Sites</value></data>
+  <data name="Module_Terminals" xml:space="preserve"><value>Terminals</value></data>
+  <data name="Module_BottleTypes" xml:space="preserve"><value>Bottle Types</value></data>
+  <data name="Module_AuditLogs" xml:space="preserve"><value>Audit Logs</value></data>
+  <data name="Module_Auth" xml:space="preserve"><value>Authentication</value></data>
+  <data name="Module_Sessions" xml:space="preserve"><value>Sessions</value></data>
+  <data name="Module_Statistics" xml:space="preserve"><value>Statistics</value></data>
+  <data name="Module_Reading" xml:space="preserve"><value>Reading</value></data>
+  <data name="Module_Reports" xml:space="preserve"><value>Reports</value></data>
+  <data name="Module_Program" xml:space="preserve"><value>Programming</value></data>
+  <data name="Module_Security" xml:space="preserve"><value>Security</value></data>
+</root>

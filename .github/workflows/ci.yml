@@ -1,0 +1,129 @@
+name: CI — GCT Gestion Bouteille
+
+on:
+  push:
+    branches: [ main, develop ]
+  pull_request:
+    branches: [ main, develop ]
+
+jobs:
+  # ─────────────────────────────────────────────
+  # Build .NET Framework solution (Windows runner)
+  # ─────────────────────────────────────────────
+  build-dotnet:
+    name: Build .NET Framework 4.7.2
+    runs-on: windows-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Setup NuGet
+        uses: NuGet/setup-nuget@v2
+
+      - name: Restore NuGet packages
+        run: nuget restore Hakim.sln
+
+      - name: Build solution (Release)
+        run: |
+          msbuild Hakim.sln `
+            /p:Configuration=Release `
+            /p:Platform="Any CPU" `
+            /m `
+            /verbosity:minimal
+
+      - name: Upload API build artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: api-release
+          path: Hakim.GestionBouteille.Api/bin/
+          retention-days: 7
+
+  # ─────────────────────────────────────────────
+  # Flutter mobile app
+  # ─────────────────────────────────────────────
+  build-flutter:
+    name: Build Flutter App
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Setup Flutter
+        uses: subosito/flutter-action@v2
+        with:
+          flutter-version: '3.x'
+          channel: 'stable'
+
+      - name: Flutter pub get
+        working-directory: Hakim.GestionBouteille.Mobile
+        run: flutter pub get
+
+      - name: Flutter analyze
+        working-directory: Hakim.GestionBouteille.Mobile
+        run: flutter analyze
+
+      - name: Flutter test
+        working-directory: Hakim.GestionBouteille.Mobile
+        run: flutter test
+
+      - name: Flutter build APK
+        working-directory: Hakim.GestionBouteille.Mobile
+        run: flutter build apk --release --no-pub
+
+      - name: Upload APK artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: flutter-apk
+          path: Hakim.GestionBouteille.Mobile/build/app/outputs/flutter-apk/app-release.apk
+          retention-days: 7
+
+  # ─────────────────────────────────────────────
+  # SonarCloud static analysis (optional — add
+  # SONAR_TOKEN secret in GitHub repo settings)
+  # ─────────────────────────────────────────────
+  sonar:
+    name: SonarCloud Analysis
+    runs-on: windows-latest
+    needs: build-dotnet
+    if: github.event_name == 'push'
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+        with:
+          fetch-depth: 0   # required for SonarCloud blame data
+
+      - name: Setup MSBuild
+        uses: microsoft/setup-msbuild@v2
+
+      - name: Setup NuGet
+        uses: NuGet/setup-nuget@v2
+
+      - name: Install SonarScanner for .NET
+        run: dotnet tool install --global dotnet-sonarscanner
+
+      - name: Restore NuGet packages
+        run: nuget restore Hakim.sln
+
+      - name: Begin SonarCloud scan
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+        run: |
+          dotnet sonarscanner begin `
+            /k:"YOUR_GITHUB_USERNAME_GCT-GestionBouteille" `
+            /o:"YOUR_GITHUB_USERNAME" `
+            /d:sonar.host.url="https://sonarcloud.io" `
+            /d:sonar.token="${{ secrets.SONAR_TOKEN }}"
+
+      - name: Build for Sonar
+        run: msbuild Hakim.sln /p:Configuration=Release /p:Platform="Any CPU" /m /verbosity:minimal
+
+      - name: End SonarCloud scan
+        env:
+          SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
+        run: dotnet sonarscanner end /d:sonar.token="${{ secrets.SONAR_TOKEN }}"

@@ -1,0 +1,77 @@
+<?xml version="1.0" encoding="utf-8"?>
+<root>
+  <xsd:schema id="root" xmlns="" xmlns:xsd="http://www.w3.org/2001/XMLSchema" xmlns:msdata="urn:schemas-microsoft-com:xml-msdata">
+    <xsd:element name="root" msdata:IsDataSet="true">
+      <xsd:complexType>
+        <xsd:choice maxOccurs="unbounded">
+          <xsd:element name="data">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" msdata:Ordinal="1" />
+              <xsd:attribute ref="xml:space" />
+            </xsd:complexType>
+          </xsd:element>
+          <xsd:element name="resheader">
+            <xsd:complexType>
+              <xsd:sequence>
+                <xsd:element name="value" type="xsd:string" minOccurs="0" msdata:Ordinal="1" />
+              </xsd:sequence>
+              <xsd:attribute name="name" type="xsd:string" use="required" />
+            </xsd:complexType>
+          </xsd:element>
+        </xsd:choice>
+      </xsd:complexType>
+    </xsd:element>
+  </xsd:schema>
+  <resheader name="resmimetype">
+    <value>text/microsoft-resx</value>
+  </resheader>
+  <resheader name="version">
+    <value>2.0</value>
+  </resheader>
+  <resheader name="reader">
+    <value>System.Resources.ResXResourceReader, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+  <resheader name="writer">
+    <value>System.Resources.ResXResourceWriter, System.Windows.Forms, Version=2.0.0.0, Culture=neutral, PublicKeyToken=b77a5c561934e089</value>
+  </resheader>
+
+  <!-- أعمدة الشبكات الافتراضية -->
+  <data name="Default_Address" xml:space="preserve"><value>العنوان</value></data>
+  <data name="Default_Code" xml:space="preserve"><value>الرمز</value></data>
+  <data name="Default_LastFiller" xml:space="preserve"><value>آخر جهة تعبئة</value></data>
+  <data name="Default_LastFillerSite" xml:space="preserve"><value>موقع آخر جهة تعبئة</value></data>
+  <data name="Default_Manufacturer" xml:space="preserve"><value>المصنع</value></data>
+  <data name="Default_ManufacturingDate" xml:space="preserve"><value>تاريخ الصنع</value></data>
+  <data name="Default_MaxPressure" xml:space="preserve"><value>الضغط الأقصى</value></data>
+  <data name="Default_MinPressure" xml:space="preserve"><value>الضغط الأدنى</value></data>
+  <data name="Default_Name" xml:space="preserve"><value>الاسم</value></data>
+  <data name="Default_Type" xml:space="preserve"><value>النوع</value></data>
+  <data name="Default_Weight" xml:space="preserve"><value>الوزن</value></data>
+
+  <!-- أعمدة الأسطوانات -->
+  <data name="Bottles_NextMaintenanceDate" xml:space="preserve"><value>الصيانة القادمة</value></data>
+  <data name="Bottles_NextPaintingDate" xml:space="preserve"><value>الطلاء القادم</value></data>
+  <data name="Bottles_NextRejectingDate" xml:space="preserve"><value>الإتلاف القادم</value></data>
+  <data name="Bottles_NextReplacementDate" xml:space="preserve"><value>الاستبدال القادم</value></data>
+  <data name="Bottles_PreviousFillingDate" xml:space="preserve"><value>آخر تعبئة</value></data>
+  <data name="Bottles_PreviousMaintenanceDate" xml:space="preserve"><value>آخر صيانة</value></data>
+  <data name="Bottles_PreviousPaintingDate" xml:space="preserve"><value>آخر طلاء</value></data>
+  <data name="Bottles_PreviousRejectingDate" xml:space="preserve"><value>آخر إتلاف</value></data>
+  <data name="Bottles_PreviousReplacementDate" xml:space="preserve"><value>آخر استبدال</value></data>
+
+  <!-- أعمدة كيانات الأسطوانات -->
+  <data name="BottlesEntities_ControlResult" xml:space="preserve"><value>نتيجة المراقبة</value></data>
+  <data name="BottlesEntities_CurrentDate" xml:space="preserve"><value>التاريخ الحالي</value></data>
+  <data name="BottlesEntities_NextDate" xml:space="preserve"><value>التاريخ التالي</value></data>
+  <data name="BottlesEntities_Owner" xml:space="preserve"><value>جهة التعبئة</value></data>
+  <data name="BottlesEntities_OwnerSite" xml:space="preserve"><value>موقع جهة التعبئة</value></data>
+  <data name="BottlesEntities_PreviousDate" xml:space="preserve"><value>التاريخ السابق</value></data>
+
+  <!-- أعمدة الأجهزة الطرفية -->
+  <data name="Terminals_IP" xml:space="preserve"><value>عنوان IP</value></data>
+  <data name="Terminals_ManageByServer" xml:space="preserve"><value>تُدار بالخادم</value></data>
+  <data name="Terminals_Port" xml:space="preserve"><value>المنفذ</value></data>
+</root>

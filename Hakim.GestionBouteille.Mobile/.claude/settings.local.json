@@ -1,0 +1,16 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(flutter devices:*)",
+      "Bash(flutter analyze:*)",
+      "Bash(find 'C:\\\\Users\\\\Zied\\\\Desktop\\\\PFE\\\\PFE CYCLE\\\\GCT\\\\20080804-Backup' -type f -name *.sln)",
+      "Bash(find 'C:\\\\Users\\\\Zied\\\\Desktop\\\\PFE\\\\PFE CYCLE\\\\GCT\\\\20080804-Backup' -type f -name *Controller.cs)",
+      "Bash(grep -r \"baseUrl\\\\|BASE_URL\\\\|http\" 'C:\\\\Users\\\\Zied\\\\Desktop\\\\PFE\\\\PFE CYCLE\\\\GCT\\\\20080804-Backup\\\\Hakim.GestionBouteille.Mobile/lib' --include=*.dart)",
+      "Bash(find 'C:\\\\Users\\\\Zied\\\\Desktop\\\\PFE\\\\PFE CYCLE\\\\GCT\\\\20080804-Backup\\\\Hakim.GestionBouteille.Data' -type f \\\\\\(-name *.sql -o -name *.cs \\\\\\))",
+      "Bash(find 'C:\\\\Users\\\\Zied\\\\Desktop\\\\PFE\\\\PFE CYCLE\\\\GCT\\\\20080804-Backup\\\\Hakim.GestionBouteille.Api' -name *Response*.cs)",
+      "Bash(find 'C:\\\\Users\\\\Zied\\\\Desktop\\\\PFE\\\\PFE CYCLE\\\\GCT\\\\20080804-Backup\\\\Hakim.GestionBouteille.Api' -name DashboardSummaryDto.cs -o -name *Dto.cs)",
+      "Bash(find 'C:\\\\Users\\\\Zied\\\\Desktop\\\\PFE\\\\PFE CYCLE\\\\GCT\\\\20080804-Backup\\\\Hakim.GestionBouteille.Api' -name *Dto.cs)",
+      "Bash(grep -r \"RoutePrefix\\\\|RouteTable\" 'C:\\\\Users\\\\Zied\\\\Desktop\\\\PFE\\\\PFE CYCLE\\\\GCT\\\\20080804-Backup\\\\Hakim.GestionBouteille.Api' --include=*.cs)"
+    ]
+  }
+}
