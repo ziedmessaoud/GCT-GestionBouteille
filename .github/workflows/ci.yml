@@ -6,42 +6,13 @@ on:
   pull_request:
     branches: [ main, develop ]
 
+# NOTE: The .NET projects (Hakim.GestionBouteille.*, Hakim.Network) target
+# .NET Framework 4.7.2 and use old-style MSBuild Web Application projects
+# (Microsoft.WebApplication.targets) which require a full Visual Studio
+# installation. They are built locally with Visual Studio 2019+.
+# CI covers Flutter (mobile) and SonarQube static analysis.
+
 jobs:
-  # ─────────────────────────────────────────────
-  # Build .NET Framework solution (Windows runner)
-  # ─────────────────────────────────────────────
-  build-dotnet:
-    name: Build .NET Framework 4.7.2
-    runs-on: windows-latest
-
-    steps:
-      - name: Checkout
-        uses: actions/checkout@v4.2.2
-
-      - name: Setup MSBuild
-        uses: microsoft/setup-msbuild@v2.0.0
-
-      - name: Setup NuGet
-        uses: NuGet/setup-nuget@v2.0.0
-
-      - name: Restore NuGet packages
-        run: nuget restore Hakim.sln
-
-      - name: Build solution (Release)
-        run: |
-          msbuild Hakim.sln `
-            /p:Configuration=Release `
-            /p:Platform="Any CPU" `
-            /m `
-            /verbosity:minimal
-
-      - name: Upload API build artifact
-        uses: actions/upload-artifact@v4.6.2
-        with:
-          name: api-release
-          path: Hakim.GestionBouteille.Api/bin/
-          retention-days: 7
-
   # ─────────────────────────────────────────────
   # Flutter mobile app
   # ─────────────────────────────────────────────
@@ -89,7 +60,6 @@ jobs:
   sonarqube:
     name: SonarQube Analysis
     runs-on: ubuntu-latest
-    needs: build-dotnet
     if: github.event_name == 'push'
 
     steps:
