@@ -124,6 +124,24 @@ jobs:
           retention-days: 14
 
   # ─────────────────────────────────────────────
+  # GitLeaks — secret / credential leak detection
+  # ─────────────────────────────────────────────
+  gitleaks:
+    name: GitLeaks Secret Scan
+    runs-on: ubuntu-latest
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4.2.2
+        with:
+          fetch-depth: 0
+
+      - name: GitLeaks Secret Scan
+        uses: gitleaks/gitleaks-action@v2
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
+  # ─────────────────────────────────────────────
   # SonarQube Analysis
   # Disabled: SonarQube server runs locally only.
   # Set if: false to skip but keep visible in pipeline.
