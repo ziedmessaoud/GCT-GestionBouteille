@@ -16,13 +16,13 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.2.2
 
       - name: Setup MSBuild
-        uses: microsoft/setup-msbuild@v2
+        uses: microsoft/setup-msbuild@v2.0.0
 
       - name: Setup NuGet
-        uses: NuGet/setup-nuget@v2
+        uses: NuGet/setup-nuget@v2.0.0
 
       - name: Restore NuGet packages
         run: nuget restore Hakim.sln
@@ -36,7 +36,7 @@ jobs:
             /verbosity:minimal
 
       - name: Upload API build artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v4.6.2
         with:
           name: api-release
           path: Hakim.GestionBouteille.Api/bin/
@@ -51,12 +51,12 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.2.2
 
       - name: Setup Flutter
-        uses: subosito/flutter-action@v2
+        uses: subosito/flutter-action@v2.16.0
         with:
-          flutter-version: '3.x'
+          flutter-version: '3.24.5'
           channel: 'stable'
 
       - name: Flutter pub get
@@ -71,15 +71,15 @@ jobs:
         working-directory: Hakim.GestionBouteille.Mobile
         run: flutter test
 
-      - name: Flutter build APK
+      - name: Flutter build APK (debug)
         working-directory: Hakim.GestionBouteille.Mobile
-        run: flutter build apk --release --no-pub
+        run: flutter build apk --debug --no-pub
 
       - name: Upload APK artifact
-        uses: actions/upload-artifact@v4
+        uses: actions/upload-artifact@v4.6.2
         with:
-          name: flutter-apk
-          path: Hakim.GestionBouteille.Mobile/build/app/outputs/flutter-apk/app-release.apk
+          name: flutter-apk-debug
+          path: Hakim.GestionBouteille.Mobile/build/app/outputs/flutter-apk/app-debug.apk
           retention-days: 7
 
   # ─────────────────────────────────────────────
@@ -94,7 +94,7 @@ jobs:
 
     steps:
       - name: Checkout
-        uses: actions/checkout@v4
+        uses: actions/checkout@v4.2.2
         with:
           fetch-depth: 0   # required for accurate blame data
 
