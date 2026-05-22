@@ -142,14 +142,11 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   # ─────────────────────────────────────────────
-  # SonarQube Analysis
-  # Disabled: SonarQube server runs locally only.
-  # Set if: false to skip but keep visible in pipeline.
+  # SonarCloud Analysis
   # ─────────────────────────────────────────────
   sonarqube:
     name: SonarQube Analysis
     runs-on: ubuntu-latest
-    if: false
 
     steps:
       - name: Checkout
@@ -158,7 +155,7 @@ jobs:
           fetch-depth: 0
 
       - name: SonarQube Scan
-        uses: SonarSource/sonarqube-scan-action@fd88b7d7ccbaefd23d8f36f73b59db7a3d246602
+        uses: SonarSource/sonarqube-scan-action@v5
         env:
           SONAR_TOKEN: ${{ secrets.SONAR_TOKEN }}
           SONAR_HOST_URL: ${{ secrets.SONAR_HOST_URL }}
