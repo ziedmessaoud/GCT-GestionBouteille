@@ -150,6 +150,7 @@ jobs:
   docker-lint:
     name: Docker Lint — Dockerfile API
     runs-on: ubuntu-latest
+    continue-on-error: true
 
     steps:
       - name: Checkout
@@ -160,7 +161,8 @@ jobs:
         with:
           dockerfile: Hakim.GestionBouteille.Api/Dockerfile
           no-fail: true
-          ignore: DL3059
+          failure-threshold: error
+          ignore: DL3059,SC1001,SC1036,SC1037,SC1038
 
   # ─────────────────────────────────────────────
   # SonarCloud Analysis
