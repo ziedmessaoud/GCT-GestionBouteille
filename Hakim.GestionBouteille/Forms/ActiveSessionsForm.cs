@@ -135,7 +135,7 @@ namespace Hakim.GestionBouteille.Forms
 
       SessionService.EndSession(userId);
       AuditService.Log("FORCE_LOGOUT", "Sessions",
-        $"Admin a forcé la déconnexion de '{username}'");
+        $"Desc_ForceLogout|{username}");
 
       LoadSessions();
     }

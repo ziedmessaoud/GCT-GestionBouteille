@@ -61,7 +61,7 @@ namespace Hakim.GestionBouteille.Dialogs
 
    private void Terminaux_Load(object sender, EventArgs e)
    {
-    AuditService.Log("VIEW", "Terminals", "Opened Terminals list");
+    AuditService.Log("VIEW", "Terminals", "Desc_Opened_Terminals");
     BindGrid(Guid.Empty,false );
    }
 
@@ -72,7 +72,7 @@ namespace Hakim.GestionBouteille.Dialogs
     {
      var t = new Data.Terminals();
      string tName = t.LoadByPrimaryKey(terminal.EntityId) ? t.Name : "?";
-     AuditService.Log("CREATE", "Terminals", $"Created terminal '{tName}'");
+     AuditService.Log("CREATE", "Terminals", $"Desc_Created|{tName}");
      BindGrid(terminal.EntityId,false );
     }
    }
@@ -98,7 +98,7 @@ namespace Hakim.GestionBouteille.Dialogs
       {
        terminals.MarkAsDeleted();
        terminals.Save();
-       AuditService.Log("DELETE", "Terminals", $"Deleted terminal '{name}'");
+       AuditService.Log("DELETE", "Terminals", $"Desc_Deleted|{name}");
        BindGrid(Guid.Empty,true );
       }
      }
@@ -111,7 +111,7 @@ namespace Hakim.GestionBouteille.Dialogs
     e.Result = terminals.Search(e.Name, e.Code);
     if (e.Result)
     {
-     AuditService.Log("VIEW", "Terminals", "Search performed");
+     AuditService.Log("VIEW", "Terminals", "Desc_Search");
      BindGrid(terminals, Guid.Empty);
      lastSearchArgs = e;
     }
@@ -180,7 +180,7 @@ namespace Hakim.GestionBouteille.Dialogs
      Terminal terminal = new Terminal(new Guid(sId));
      if (terminal.ShowDialog(this) == DialogResult.OK)
      {
-      AuditService.Log("UPDATE", "Terminals", $"Modified terminal '{sName}'");
+      AuditService.Log("UPDATE", "Terminals", $"Desc_Modified|{sName}");
       BindGrid(terminal.EntityId, true);
      }
     }

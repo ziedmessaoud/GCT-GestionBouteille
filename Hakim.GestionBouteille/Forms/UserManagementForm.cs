@@ -258,7 +258,7 @@ namespace Hakim.GestionBouteille.Forms
       }
 
       AuditService.Log("UNLOCK", "Security",
-        $"Admin a déverrouillé manuellement le compte '{username}'");
+        $"Desc_Unlock_Account|{username}");
 
       XtraMessageBox.Show(
         $"Le compte '{username}' a été déverrouillé.",

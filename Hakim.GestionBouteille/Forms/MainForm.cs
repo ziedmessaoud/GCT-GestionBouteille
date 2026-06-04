@@ -594,121 +594,121 @@ namespace Hakim.GestionBouteille.Forms
 
     private void manufacturersMenuItem_Click(object sender, EventArgs e)
     {
-      AuditService.Log("VIEW", "Manufacturers", "Opened Manufacturers");
+      AuditService.Log("VIEW", "Manufacturers", "Desc_Opened_Manufacturers");
       new Dialogs.Fabricants().ShowDialog(this);
     }
 
     private void fillersMenuItem_Click(object sender, EventArgs e)
     {
-      AuditService.Log("VIEW", "Fillers", "Opened Fillers");
+      AuditService.Log("VIEW", "Fillers", "Desc_Opened_Fillers");
       new Dialogs.Emplisseurs().ShowDialog(this);
     }
 
     private void bottleTypesMenuItem_Click(object sender, EventArgs e)
     {
-      AuditService.Log("VIEW", "BottleTypes", "Opened Bottle Types");
+      AuditService.Log("VIEW", "BottleTypes", "Desc_Opened_BottleTypes");
       new Dialogs.TypesBouteilles().ShowDialog(this);
     }
 
     private void sitesMenuItem_Click(object sender, EventArgs e)
     {
-      AuditService.Log("VIEW", "Sites", "Opened Sites");
+      AuditService.Log("VIEW", "Sites", "Desc_Opened_Sites");
       new Dialogs.Sites().ShowDialog(this);
     }
 
     private void optionsMenuItem_Click(object sender, EventArgs e)
     {
-      AuditService.Log("VIEW", "Options", "Opened Options");
+      AuditService.Log("VIEW", "Options", "Desc_Opened_Options");
       new Dialogs.Options().ShowDialog(this);
     }
 
     private void programmedBottlesMenuItem_Click(object sender, EventArgs e)
     {
-      AuditService.Log("VIEW", "Program", "Viewed Programmed Bottles");
+      AuditService.Log("VIEW", "Program", "Desc_Program_ViewProgrammed");
       new Dialogs.Bouteilles().ShowDialog(this);
     }
 
     private void terminalsMenuItem_Click(object sender, EventArgs e)
     {
-      AuditService.Log("VIEW", "Terminals", "Opened Terminals");
+      AuditService.Log("VIEW", "Terminals", "Desc_Opened_Terminals");
       new Dialogs.Terminaux().ShowDialog(this);
     }
 
     private void etatsBottlesMenuItem_Click(object sender, EventArgs e)
     {
-      AuditService.Log("VIEW", "Reports", "Opened Bottle History report");
+      AuditService.Log("VIEW", "Reports", "Desc_Report_BottleHistory");
       new BottlesHistory().ShowDialog(this);
     }
 
     private void operationEtatsMenuItem_Click(object sender, EventArgs e)
     {
-      AuditService.Log("VIEW", "Reports", "Opened Single Bottle report");
+      AuditService.Log("VIEW", "Reports", "Desc_Report_SingleBottle");
       new BottleHistory().ShowDialog(this);
     }
 
     private void operationsEtatsTodayMenuItem_Click(object sender, EventArgs e)
     {
-      AuditService.Log("VIEW", "Reports", "Opened Today's Operations report");
+      AuditService.Log("VIEW", "Reports", "Desc_Report_TodaysOps");
       new BottlesHistoryToday().ShowDialog(this);
     }
 
 
     private void terminalDateTimeMenuItem_Click(object sender, EventArgs e)
     {
-      AuditService.Log("VIEW", "Terminals", "Opened Terminal Date/Time");
+      AuditService.Log("VIEW", "Terminals", "Desc_Terminals_DateTime");
       new Hakim.Network.Dialogs.TerminalDateTime(
         Configurations.ClientServerHost, Configurations.ClientServerPort).Show(this);
     }
 
     private void getAllTerminalsMenuItem_Click(object sender, EventArgs e)
     {
-      AuditService.Log("VIEW", "Terminals", "Viewed All Terminals");
+      AuditService.Log("VIEW", "Terminals", "Desc_Terminals_ViewAll");
       new Hakim.Network.Dialogs.GetAllTerminals(
         Configurations.ClientServerHost, Configurations.ClientServerPort).Show(this);
     }
 
     private void getConnectedTerminalsMenuItem_Click(object sender, EventArgs e)
     {
-      AuditService.Log("VIEW", "Terminals", "Viewed Connected Terminals");
+      AuditService.Log("VIEW", "Terminals", "Desc_Terminals_ViewConnected");
       new Hakim.Network.Dialogs.GetConnectedTerminals(
         Configurations.ClientServerHost, Configurations.ClientServerPort).Show(this);
     }
 
-    private void showDataAllMenuItem_Click(object sender, EventArgs e)       { AuditService.Log("VIEW", "Reading", "Viewed All Data"); new BottlesForm().Show(this); }
-    private void showDataIncommingMenuItem_Click(object sender, EventArgs e)  { AuditService.Log("VIEW", "Reading", "Viewed Incoming"); new BottleForm((ushort)UserTerminalCommands.ScanModeInComming).Show(this); }
-    private void showDataOutCommingMenuItem_Click(object sender, EventArgs e) { AuditService.Log("VIEW", "Reading", "Viewed Outcoming"); new BottleForm((ushort)UserTerminalCommands.ScanModeOutComming).Show(this); }
-    private void showDataRejectingInMenuItem_Click(object sender, EventArgs e){ AuditService.Log("VIEW", "Reading", "Viewed Rejecting In"); new BottleForm((ushort)UserTerminalCommands.ScanModeRejectingIn).Show(this); }
-    private void showDataRejectingOutMenuItem_Click(object sender, EventArgs e){ AuditService.Log("VIEW", "Reading", "Viewed Rejecting Out"); new BottleForm((ushort)UserTerminalCommands.ScanModeRejectingOut).Show(this); }
-    private void showDataPaintingInMenuItem_Click(object sender, EventArgs e) { AuditService.Log("VIEW", "Reading", "Viewed Painting In"); new BottleForm((ushort)UserTerminalCommands.ScanModePaintingIn).Show(this); }
-    private void showDataPaintingOutMenuItem_Click(object sender, EventArgs e){ AuditService.Log("VIEW", "Reading", "Viewed Painting Out"); new BottleForm((ushort)UserTerminalCommands.ScanModePaintingOut).Show(this); }
-    private void showDataMaintenanceInMenuItem_Click(object sender, EventArgs e) { AuditService.Log("VIEW", "Reading", "Viewed Maintenance In"); new BottleForm((ushort)UserTerminalCommands.ScanModeMaintenanceIn).Show(this); }
-    private void showDataMaintenanceOutMenuItem_Click(object sender, EventArgs e){ AuditService.Log("VIEW", "Reading", "Viewed Maintenance Out"); new BottleForm((ushort)UserTerminalCommands.ScanModeMaintenanceOut).Show(this); }
-    private void showDataReplacementInMenuItem_Click(object sender, EventArgs e) { AuditService.Log("VIEW", "Reading", "Viewed Replacement In"); new BottleForm((ushort)UserTerminalCommands.ScanModeReplacementIn).Show(this); }
-    private void showDataReplacementOutMenuItem_Click(object sender, EventArgs e){ AuditService.Log("VIEW", "Reading", "Viewed Replacement Out"); new BottleForm((ushort)UserTerminalCommands.ScanModeReplacementOut).Show(this); }
-    private void showDataPressureTestMenuItem_Click(object sender, EventArgs e)  { AuditService.Log("VIEW", "Reading", "Viewed Pressure Test"); new BottleForm((ushort)UserTerminalCommands.ScanModePressureTest).Show(this); }
-    private void showDataFillingMenuItem_Click(object sender, EventArgs e)       { AuditService.Log("VIEW", "Reading", "Viewed Filling"); new BottleForm((ushort)UserTerminalCommands.ScanModeFilling).Show(this); }
+    private void showDataAllMenuItem_Click(object sender, EventArgs e)       { AuditService.Log("VIEW", "Reading", "Desc_Reading_AllData"); new BottlesForm().Show(this); }
+    private void showDataIncommingMenuItem_Click(object sender, EventArgs e)  { AuditService.Log("VIEW", "Reading", "Desc_Reading_Incoming"); new BottleForm((ushort)UserTerminalCommands.ScanModeInComming).Show(this); }
+    private void showDataOutCommingMenuItem_Click(object sender, EventArgs e) { AuditService.Log("VIEW", "Reading", "Desc_Reading_Outcoming"); new BottleForm((ushort)UserTerminalCommands.ScanModeOutComming).Show(this); }
+    private void showDataRejectingInMenuItem_Click(object sender, EventArgs e){ AuditService.Log("VIEW", "Reading", "Desc_Reading_RejectingIn"); new BottleForm((ushort)UserTerminalCommands.ScanModeRejectingIn).Show(this); }
+    private void showDataRejectingOutMenuItem_Click(object sender, EventArgs e){ AuditService.Log("VIEW", "Reading", "Desc_Reading_RejectingOut"); new BottleForm((ushort)UserTerminalCommands.ScanModeRejectingOut).Show(this); }
+    private void showDataPaintingInMenuItem_Click(object sender, EventArgs e) { AuditService.Log("VIEW", "Reading", "Desc_Reading_PaintingIn"); new BottleForm((ushort)UserTerminalCommands.ScanModePaintingIn).Show(this); }
+    private void showDataPaintingOutMenuItem_Click(object sender, EventArgs e){ AuditService.Log("VIEW", "Reading", "Desc_Reading_PaintingOut"); new BottleForm((ushort)UserTerminalCommands.ScanModePaintingOut).Show(this); }
+    private void showDataMaintenanceInMenuItem_Click(object sender, EventArgs e) { AuditService.Log("VIEW", "Reading", "Desc_Reading_MaintenanceIn"); new BottleForm((ushort)UserTerminalCommands.ScanModeMaintenanceIn).Show(this); }
+    private void showDataMaintenanceOutMenuItem_Click(object sender, EventArgs e){ AuditService.Log("VIEW", "Reading", "Desc_Reading_MaintenanceOut"); new BottleForm((ushort)UserTerminalCommands.ScanModeMaintenanceOut).Show(this); }
+    private void showDataReplacementInMenuItem_Click(object sender, EventArgs e) { AuditService.Log("VIEW", "Reading", "Desc_Reading_ReplacementIn"); new BottleForm((ushort)UserTerminalCommands.ScanModeReplacementIn).Show(this); }
+    private void showDataReplacementOutMenuItem_Click(object sender, EventArgs e){ AuditService.Log("VIEW", "Reading", "Desc_Reading_ReplacementOut"); new BottleForm((ushort)UserTerminalCommands.ScanModeReplacementOut).Show(this); }
+    private void showDataPressureTestMenuItem_Click(object sender, EventArgs e)  { AuditService.Log("VIEW", "Reading", "Desc_Reading_PressureTest"); new BottleForm((ushort)UserTerminalCommands.ScanModePressureTest).Show(this); }
+    private void showDataFillingMenuItem_Click(object sender, EventArgs e)       { AuditService.Log("VIEW", "Reading", "Desc_Reading_Filling"); new BottleForm((ushort)UserTerminalCommands.ScanModeFilling).Show(this); }
 
     private void showStatisticsChartMenuItem_Click(object sender, EventArgs e)
     {
-      AuditService.Log("VIEW", "Statistics", "Opened Statistics Charts");
+      AuditService.Log("VIEW", "Statistics", "Desc_Opened_Stats_Charts");
       using (var frm = new StatisticsChartForm()) frm.ShowDialog(this);
     }
 
-    private void showStatisticsAllMenuItem_Click(object sender, EventArgs e)           { AuditService.Log("VIEW", "Statistics", "Opened Statistics - All"); ShowStatisticForm(0, 0); }
-    private void showStatisticsIcommingMenuItem_Click(object sender, EventArgs e)      { AuditService.Log("VIEW", "Statistics", "Opened Statistics - Incoming"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeInComming); }
-    private void showStatisticsOutCommingMenuItem_Click(object sender, EventArgs e)    { AuditService.Log("VIEW", "Statistics", "Opened Statistics - Outcoming"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeOutComming); }
-    private void showStatisticsRejectingInMenuItem_Click(object sender, EventArgs e)   { AuditService.Log("VIEW", "Statistics", "Opened Statistics - Rejecting In"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeRejectingIn); }
-    private void showStatisticsRejectingOutMenuItem_Click(object sender, EventArgs e)  { AuditService.Log("VIEW", "Statistics", "Opened Statistics - Rejecting Out"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeRejectingOut); }
-    private void showStatisticsPaintingInMenuItem_Click(object sender, EventArgs e)    { AuditService.Log("VIEW", "Statistics", "Opened Statistics - Painting In"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModePaintingIn); }
-    private void showStatisticsPaintingOutMenuItem_Click(object sender, EventArgs e)   { AuditService.Log("VIEW", "Statistics", "Opened Statistics - Painting Out"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModePaintingOut); }
-    private void showStatisticsMaintenanceInMenuItem_Click(object sender, EventArgs e) { AuditService.Log("VIEW", "Statistics", "Opened Statistics - Maintenance In"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeMaintenanceIn); }
-    private void showStatisticsMaintenanceOutMenuItem_Click(object sender, EventArgs e){ AuditService.Log("VIEW", "Statistics", "Opened Statistics - Maintenance Out"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeMaintenanceOut); }
-    private void showStatisticsReplacementInMenuItem_Click(object sender, EventArgs e) { AuditService.Log("VIEW", "Statistics", "Opened Statistics - Replacement In"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeReplacementIn); }
-    private void showStatisticsReplacementOutMenuItem_Click(object sender, EventArgs e){ AuditService.Log("VIEW", "Statistics", "Opened Statistics - Replacement Out"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeReplacementOut); }
-    private void showStatisticsPressureTestMenuItem_Click(object sender, EventArgs e)  { AuditService.Log("VIEW", "Statistics", "Opened Statistics - Pressure Test"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModePressureTest); }
+    private void showStatisticsAllMenuItem_Click(object sender, EventArgs e)           { AuditService.Log("VIEW", "Statistics", "Desc_Stats_All"); ShowStatisticForm(0, 0); }
+    private void showStatisticsIcommingMenuItem_Click(object sender, EventArgs e)      { AuditService.Log("VIEW", "Statistics", "Desc_Stats_Incoming"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeInComming); }
+    private void showStatisticsOutCommingMenuItem_Click(object sender, EventArgs e)    { AuditService.Log("VIEW", "Statistics", "Desc_Stats_Outcoming"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeOutComming); }
+    private void showStatisticsRejectingInMenuItem_Click(object sender, EventArgs e)   { AuditService.Log("VIEW", "Statistics", "Desc_Stats_RejectingIn"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeRejectingIn); }
+    private void showStatisticsRejectingOutMenuItem_Click(object sender, EventArgs e)  { AuditService.Log("VIEW", "Statistics", "Desc_Stats_RejectingOut"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeRejectingOut); }
+    private void showStatisticsPaintingInMenuItem_Click(object sender, EventArgs e)    { AuditService.Log("VIEW", "Statistics", "Desc_Stats_PaintingIn"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModePaintingIn); }
+    private void showStatisticsPaintingOutMenuItem_Click(object sender, EventArgs e)   { AuditService.Log("VIEW", "Statistics", "Desc_Stats_PaintingOut"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModePaintingOut); }
+    private void showStatisticsMaintenanceInMenuItem_Click(object sender, EventArgs e) { AuditService.Log("VIEW", "Statistics", "Desc_Stats_MaintenanceIn"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeMaintenanceIn); }
+    private void showStatisticsMaintenanceOutMenuItem_Click(object sender, EventArgs e){ AuditService.Log("VIEW", "Statistics", "Desc_Stats_MaintenanceOut"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeMaintenanceOut); }
+    private void showStatisticsReplacementInMenuItem_Click(object sender, EventArgs e) { AuditService.Log("VIEW", "Statistics", "Desc_Stats_ReplacementIn"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeReplacementIn); }
+    private void showStatisticsReplacementOutMenuItem_Click(object sender, EventArgs e){ AuditService.Log("VIEW", "Statistics", "Desc_Stats_ReplacementOut"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModeReplacementOut); }
+    private void showStatisticsPressureTestMenuItem_Click(object sender, EventArgs e)  { AuditService.Log("VIEW", "Statistics", "Desc_Stats_PressureTest"); ShowStatisticForm(0, (ushort)UserTerminalCommands.ScanModePressureTest); }
 
-    private void programBottleMenuItem_Click(object sender, EventArgs e)  { AuditService.Log("VIEW", "Program", "Opened Program Bottle"); new ProgramChip().ShowDialog(this); }
-    private void graphiqueMenuItem_Click(object sender, EventArgs e)       { AuditService.Log("VIEW", "Reports", "Opened Traceability Graphic"); ShowGeneralStatisticForm(0, 0); }
+    private void programBottleMenuItem_Click(object sender, EventArgs e)  { AuditService.Log("VIEW", "Program", "Desc_Program_OpenChip"); new ProgramChip().ShowDialog(this); }
+    private void graphiqueMenuItem_Click(object sender, EventArgs e)       { AuditService.Log("VIEW", "Reports", "Desc_Report_Traceability"); ShowGeneralStatisticForm(0, 0); }
 
     void ShowStatisticForm(byte type, ushort command)       { new Statistic(type, command, true).ShowDialog(this); }
     void ShowGeneralStatisticForm(byte type, ushort command){ new GeneralStatistics(type, command, true).ShowDialog(this); }
@@ -999,7 +999,7 @@ namespace Hakim.GestionBouteille.Forms
 
       DateTime last = SessionService.GetLastActivity(Auth.SessionManager.UserId);
       if ((DateTime.Now - last).TotalMinutes >= INACTIVITY_LIMIT_MINUTES)
-        ForceLogout("Déconnexion automatique pour inactivité (15 min).");
+        ForceLogout("Desc_AutoLogout");
     }
 
     private void ForceLogout(string reason, string auditAction = "AUTO_LOGOUT")
@@ -1054,7 +1054,7 @@ namespace Hakim.GestionBouteille.Forms
           return;
         }
         SessionService.EndSession(Auth.SessionManager.UserId);
-        AuditService.Log("LOGOUT", "Auth", "User logged out");
+        AuditService.Log("LOGOUT", "Auth", "Desc_Logout");
       }
     }
 

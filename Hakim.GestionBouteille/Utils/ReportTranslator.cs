@@ -1,5 +1,6 @@
 using System;
 using System.Collections.Generic;
+using System.Drawing;
 using System.IO;
 using System.Reflection;
 using CrystalDecisions.CrystalReports.Engine;
@@ -86,6 +87,71 @@ namespace Hakim.GestionBouteille.Utils
         /// <summary>
         /// Replaces the Text of every TextObject in all sections of the report
         /// whose trimmed text matches a key in <paramref name="translations"/>.
+        /// Applies a modern colour palette to all sections and objects of the report.
+        /// Call after LoadFresh() — section backgrounds, text colours, and field colours
+        /// are set programmatically so the 2008-era .rpt template renders with a contemporary look.
+        /// All mutations are wrapped in try-catch so a single unsupported property never aborts the whole pass.
+        /// </summary>
+        public static void ApplyModernStyle(ReportDocument report)
+        {
+            // ── Palette ───────────────────────────────────────────────────────
+            var navyBg    = Color.FromArgb(30,  42,  58);   // report header
+            var blueBg    = Color.FromArgb(30, 136, 229);   // page header (column labels)
+            var lightBg   = Color.FromArgb(228, 234, 242);  // group headers / footers
+            var whiteBg   = Color.White;                     // detail rows
+            var veryLight = Color.FromArgb(245, 247, 250);  // page / report footers
+            var darkText  = Color.FromArgb(30,  42,  58);
+            var whiteText = Color.White;
+            var grayText  = Color.FromArgb(100, 110, 120);
+
+            try
+            {
+                foreach (Section section in report.ReportDefinition.Sections)
+                {
+                    Color bg, fg;
+                    switch (section.Kind)
+                    {
+                        case AreaSectionKind.ReportHeader:
+                            bg = navyBg;    fg = whiteText; break;
+                        case AreaSectionKind.PageHeader:
+                            bg = blueBg;    fg = whiteText; break;
+                        case AreaSectionKind.GroupHeader:
+                            bg = lightBg;   fg = darkText;  break;
+                        case AreaSectionKind.Detail:
+                            bg = whiteBg;   fg = darkText;  break;
+                        case AreaSectionKind.GroupFooter:
+                            bg = lightBg;   fg = darkText;  break;
+                        case AreaSectionKind.ReportFooter:
+                        case AreaSectionKind.PageFooter:
+                            bg = veryLight; fg = grayText;  break;
+                        default:
+                            continue;
+                    }
+
+                    try { section.SectionFormat.BackColor = bg; } catch { }
+
+                    foreach (ReportObject obj in section.ReportObjects)
+                    {
+                        try
+                        {
+                            if (obj is TextObject txt)
+                            {
+                                txt.Color             = fg;
+                                txt.Border.BackColor  = bg;
+                            }
+                            else if (obj is FieldObject fld)
+                            {
+                                fld.Color             = fg;
+                                fld.Border.BackColor  = bg;
+                            }
+                        }
+                        catch { }
+                    }
+                }
+            }
+            catch { }
+        }
+
         /// Must be called on a document returned by LoadFresh(), not on a shared ReportClass instance.
         /// </summary>
         public static void TranslateTextObjects(ReportDocument report, Dictionary<string, string> translations)

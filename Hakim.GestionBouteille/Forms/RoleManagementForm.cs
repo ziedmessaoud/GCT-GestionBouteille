@@ -11,37 +11,61 @@ namespace Hakim.GestionBouteille.Forms
 {
   public partial class RoleManagementForm : XtraForm
   {
-    // All known permission codes with friendly labels
-    static readonly List<KeyValuePair<string, string>> AllPermissions =
-      new List<KeyValuePair<string, string>>
+    // All known permission codes (labels come from resources — see GetPermissionLabel)
+    static readonly string[] _allPermissionCodes =
+    {
+      PermissionCodes.ViewManufacturers,
+      PermissionCodes.EditManufacturers,
+      PermissionCodes.ViewFillers,
+      PermissionCodes.EditFillers,
+      PermissionCodes.ViewSites,
+      PermissionCodes.EditSites,
+      PermissionCodes.ViewBottleTypes,
+      PermissionCodes.EditBottleTypes,
+      PermissionCodes.ViewTerminals,
+      PermissionCodes.EditTerminals,
+      PermissionCodes.ViewOptions,
+      PermissionCodes.EditOptions,
+      PermissionCodes.ViewReadingData,
+      PermissionCodes.AccessStatistics,
+      PermissionCodes.AccessReports,
+      PermissionCodes.ProgramBottles,
+      PermissionCodes.ManageUsers,
+      PermissionCodes.ManageRoles,
+    };
+
+    static string GetPermissionLabel(string code)
+    {
+      switch (code)
       {
-        new KeyValuePair<string,string>(PermissionCodes.ViewManufacturers, "View Manufacturers"),
-        new KeyValuePair<string,string>(PermissionCodes.EditManufacturers, "Edit Manufacturers"),
-        new KeyValuePair<string,string>(PermissionCodes.ViewFillers,       "View Fillers"),
-        new KeyValuePair<string,string>(PermissionCodes.EditFillers,       "Edit Fillers"),
-        new KeyValuePair<string,string>(PermissionCodes.ViewSites,         "View Sites"),
-        new KeyValuePair<string,string>(PermissionCodes.EditSites,         "Edit Sites"),
-        new KeyValuePair<string,string>(PermissionCodes.ViewBottleTypes,   "View Bottle Types"),
-        new KeyValuePair<string,string>(PermissionCodes.EditBottleTypes,   "Edit Bottle Types"),
-        new KeyValuePair<string,string>(PermissionCodes.ViewTerminals,     "View Terminals"),
-        new KeyValuePair<string,string>(PermissionCodes.EditTerminals,     "Edit Terminals"),
-        new KeyValuePair<string,string>(PermissionCodes.ViewOptions,       "View Options"),
-        new KeyValuePair<string,string>(PermissionCodes.EditOptions,       "Edit Options"),
-        new KeyValuePair<string,string>(PermissionCodes.ViewReadingData,   "View Reading Data"),
-        new KeyValuePair<string,string>(PermissionCodes.AccessStatistics,  "Access Statistics"),
-        new KeyValuePair<string,string>(PermissionCodes.AccessReports,     "Access Reports"),
-        new KeyValuePair<string,string>(PermissionCodes.ProgramBottles,    "Program Bottles"),
-        new KeyValuePair<string,string>(PermissionCodes.ManageUsers,       "Manage Users"),
-        new KeyValuePair<string,string>(PermissionCodes.ManageRoles,       "Manage Roles"),
-      };
+        case PermissionCodes.ViewManufacturers: return Properties.Resources.Perm_ViewManufacturers;
+        case PermissionCodes.EditManufacturers: return Properties.Resources.Perm_EditManufacturers;
+        case PermissionCodes.ViewFillers:       return Properties.Resources.Perm_ViewFillers;
+        case PermissionCodes.EditFillers:       return Properties.Resources.Perm_EditFillers;
+        case PermissionCodes.ViewSites:         return Properties.Resources.Perm_ViewSites;
+        case PermissionCodes.EditSites:         return Properties.Resources.Perm_EditSites;
+        case PermissionCodes.ViewBottleTypes:   return Properties.Resources.Perm_ViewBottleTypes;
+        case PermissionCodes.EditBottleTypes:   return Properties.Resources.Perm_EditBottleTypes;
+        case PermissionCodes.ViewTerminals:     return Properties.Resources.Perm_ViewTerminals;
+        case PermissionCodes.EditTerminals:     return Properties.Resources.Perm_EditTerminals;
+        case PermissionCodes.ViewOptions:       return Properties.Resources.Perm_ViewOptions;
+        case PermissionCodes.EditOptions:       return Properties.Resources.Perm_EditOptions;
+        case PermissionCodes.ViewReadingData:   return Properties.Resources.Perm_ViewReadingData;
+        case PermissionCodes.AccessStatistics:  return Properties.Resources.Perm_AccessStatistics;
+        case PermissionCodes.AccessReports:     return Properties.Resources.Perm_AccessReports;
+        case PermissionCodes.ProgramBottles:    return Properties.Resources.Perm_ProgramBottles;
+        case PermissionCodes.ManageUsers:       return Properties.Resources.Perm_ManageUsers;
+        case PermissionCodes.ManageRoles:       return Properties.Resources.Perm_ManageRoles;
+        default:                                return code;
+      }
+    }
 
     int _selectedRoleId = -1;
 
     public RoleManagementForm()
     {
       InitializeComponent();
-      ApplyLanguage();
-      PopulatePermissionList();
+      ApplyLanguage();   // also calls PopulatePermissionList()
       LoadRoles();
     }
 
@@ -55,15 +79,34 @@ namespace Hakim.GestionBouteille.Forms
       btnDeleteRole.Text      = Properties.Resources.Admin_DeleteSelectedRole;
       grpPermissions.Text     = Properties.Resources.Admin_PermissionsForRole;
       btnSave.Text            = Properties.Resources.Admin_SavePermissions;
+      PopulatePermissionList();
     }
 
-    // ── Populate checkbox list ────────────────────────────────────
+    // ── Populate checkbox list (rebuilds labels from current language) ────
 
     void PopulatePermissionList()
     {
+      // Preserve current check states across language changes
+      var checkedCodes = new HashSet<string>();
+      for (int i = 0; i < clbPermissions.Items.Count; i++)
+        if (clbPermissions.Items[i].CheckState == CheckState.Checked)
+        {
+          var pi = clbPermissions.Items[i].Value as PermItem;
+          if (pi != null) checkedCodes.Add(pi.Code);
+        }
+
       clbPermissions.Items.Clear();
-      foreach (var p in AllPermissions)
-        clbPermissions.Items.Add(p, false);
+      foreach (var code in _allPermissionCodes)
+        clbPermissions.Items.Add(new PermItem(code, GetPermissionLabel(code)), false);
+
+      // Restore check states
+      if (checkedCodes.Count > 0)
+        for (int i = 0; i < clbPermissions.Items.Count; i++)
+        {
+          var pi = clbPermissions.Items[i].Value as PermItem;
+          if (pi != null && checkedCodes.Contains(pi.Code))
+            clbPermissions.Items[i].CheckState = CheckState.Checked;
+        }
     }
 
     // ── Load roles into listbox ───────────────────────────────────
@@ -131,9 +174,10 @@ namespace Hakim.GestionBouteille.Forms
 
       for (int i = 0; i < clbPermissions.Items.Count; i++)
       {
-        var item = (KeyValuePair<string,string>)clbPermissions.Items[i].Value;
+        var pi = clbPermissions.Items[i].Value as PermItem;
+        if (pi == null) continue;
         clbPermissions.Items[i].CheckState =
-          granted.Contains(item.Key) ? CheckState.Checked : CheckState.Unchecked;
+          granted.Contains(pi.Code) ? CheckState.Checked : CheckState.Unchecked;
       }
     }
 
@@ -162,13 +206,14 @@ namespace Hakim.GestionBouteille.Forms
             foreach (DevExpress.XtraEditors.Controls.CheckedListBoxItem item in clbPermissions.Items)
             {
               if (item.CheckState != CheckState.Checked) continue;
-              var p = (KeyValuePair<string,string>)item.Value;
+              var pi = item.Value as PermItem;
+              if (pi == null) continue;
               using (var ins = new SqlCommand(
                 "INSERT INTO RolePermissions (RoleId, PermissionCode) VALUES (@rid, @code)",
                 conn, tx))
               {
                 ins.Parameters.AddWithValue("@rid",  _selectedRoleId);
-                ins.Parameters.AddWithValue("@code", p.Key);
+                ins.Parameters.AddWithValue("@code", pi.Code);
                 ins.ExecuteNonQuery();
               }
             }
@@ -260,13 +305,21 @@ namespace Hakim.GestionBouteille.Forms
       }
     }
 
-    // ── Helper type ───────────────────────────────────────────────
+    // ── Helper types ──────────────────────────────────────────────
 
     class RoleItem
     {
       public int    Id   { get; set; }
       public string Name { get; set; }
       public override string ToString() => Name;
+    }
+
+    class PermItem
+    {
+      public string Code  { get; }
+      public string Label { get; }
+      public PermItem(string code, string label) { Code = code; Label = label; }
+      public override string ToString() => Label;
     }
   }
 }

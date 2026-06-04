@@ -1594,5 +1594,23 @@ namespace Hakim.GestionBouteille.Properties {
         internal static string Module_Reports      { get { return ResourceManager.GetString("Module_Reports",      resourceCulture); } }
         internal static string Module_Program      { get { return ResourceManager.GetString("Module_Program",      resourceCulture); } }
         internal static string Module_Security     { get { return ResourceManager.GetString("Module_Security",     resourceCulture); } }
+        internal static string Perm_ViewManufacturers { get { return ResourceManager.GetString("Perm_ViewManufacturers", resourceCulture); } }
+        internal static string Perm_EditManufacturers { get { return ResourceManager.GetString("Perm_EditManufacturers", resourceCulture); } }
+        internal static string Perm_ViewFillers       { get { return ResourceManager.GetString("Perm_ViewFillers",       resourceCulture); } }
+        internal static string Perm_EditFillers       { get { return ResourceManager.GetString("Perm_EditFillers",       resourceCulture); } }
+        internal static string Perm_ViewSites         { get { return ResourceManager.GetString("Perm_ViewSites",         resourceCulture); } }
+        internal static string Perm_EditSites         { get { return ResourceManager.GetString("Perm_EditSites",         resourceCulture); } }
+        internal static string Perm_ViewBottleTypes   { get { return ResourceManager.GetString("Perm_ViewBottleTypes",   resourceCulture); } }
+        internal static string Perm_EditBottleTypes   { get { return ResourceManager.GetString("Perm_EditBottleTypes",   resourceCulture); } }
+        internal static string Perm_ViewTerminals     { get { return ResourceManager.GetString("Perm_ViewTerminals",     resourceCulture); } }
+        internal static string Perm_EditTerminals     { get { return ResourceManager.GetString("Perm_EditTerminals",     resourceCulture); } }
+        internal static string Perm_ViewOptions       { get { return ResourceManager.GetString("Perm_ViewOptions",       resourceCulture); } }
+        internal static string Perm_EditOptions       { get { return ResourceManager.GetString("Perm_EditOptions",       resourceCulture); } }
+        internal static string Perm_ViewReadingData   { get { return ResourceManager.GetString("Perm_ViewReadingData",   resourceCulture); } }
+        internal static string Perm_AccessStatistics  { get { return ResourceManager.GetString("Perm_AccessStatistics",  resourceCulture); } }
+        internal static string Perm_AccessReports     { get { return ResourceManager.GetString("Perm_AccessReports",     resourceCulture); } }
+        internal static string Perm_ProgramBottles    { get { return ResourceManager.GetString("Perm_ProgramBottles",    resourceCulture); } }
+        internal static string Perm_ManageUsers       { get { return ResourceManager.GetString("Perm_ManageUsers",       resourceCulture); } }
+        internal static string Perm_ManageRoles       { get { return ResourceManager.GetString("Perm_ManageRoles",       resourceCulture); } }
     }
 }

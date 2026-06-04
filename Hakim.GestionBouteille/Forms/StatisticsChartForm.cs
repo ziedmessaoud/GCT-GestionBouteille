@@ -92,7 +92,7 @@ namespace Hakim.GestionBouteille.Forms
 
 		private void StatisticsChartForm_Load(object sender, EventArgs e)
 		{
-			AuditService.Log("VIEW", "Statistics", "Opened Statistics Charts");
+			AuditService.Log("VIEW", "Statistics", "Desc_Opened_Stats_Charts");
 			RefreshByOperation();
 			RefreshByDay();
 		}

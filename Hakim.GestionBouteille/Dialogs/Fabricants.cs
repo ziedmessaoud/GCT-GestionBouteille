@@ -63,7 +63,7 @@ namespace Hakim.GestionBouteille.Dialogs
 
    private void Fabriquants_Load(object sender, EventArgs e)
    {
-    AuditService.Log("VIEW", "Manufacturers", "Opened Manufacturers list");
+    AuditService.Log("VIEW", "Manufacturers", "Desc_Opened_Manufacturers");
     BindGrid(Guid.Empty, false);
    }
 
@@ -79,7 +79,7 @@ namespace Hakim.GestionBouteille.Dialogs
     {
      var m = new Data.Manufacturers();
      string mName = m.LoadByPrimaryKey(fabricant.EntityId) ? m.Name : "?";
-     AuditService.Log("CREATE", "Manufacturers", $"Created manufacturer '{mName}'");
+     AuditService.Log("CREATE", "Manufacturers", $"Desc_Created|{mName}");
      BindGrid(fabricant.EntityId, false);
     }
    }
@@ -100,7 +100,7 @@ namespace Hakim.GestionBouteille.Dialogs
       {
         manufacturers.MarkAsDeleted();
         manufacturers.Save();
-        AuditService.Log("DELETE", "Manufacturers", $"Deleted manufacturer '{name}'");
+        AuditService.Log("DELETE", "Manufacturers", $"Desc_Deleted|{name}");
         BindGrid(Guid.Empty, true);
       }
      }
@@ -113,7 +113,7 @@ namespace Hakim.GestionBouteille.Dialogs
     e.Result = manufacturers.Search(e.Name , e.Code);
     if (e.Result)
     {
-      AuditService.Log("VIEW", "Manufacturers", "Search performed");
+      AuditService.Log("VIEW", "Manufacturers", "Desc_Search");
       BindGrid(manufacturers, Guid.Empty);
      lastSearchArgs = e;
     }
@@ -179,7 +179,7 @@ namespace Hakim.GestionBouteille.Dialogs
      Fabricant fabricant = new Fabricant(new Guid(sId));
      if (fabricant.ShowDialog(this) == DialogResult.OK)
      {
-      AuditService.Log("UPDATE", "Manufacturers", $"Modified manufacturer '{sName}'");
+      AuditService.Log("UPDATE", "Manufacturers", $"Desc_Modified|{sName}");
       BindGrid(fabricant.EntityId, true);
      }
     }

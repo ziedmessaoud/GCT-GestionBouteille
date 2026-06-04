@@ -470,4 +470,78 @@
   <data name="Module_Reports" xml:space="preserve"><value>التقارير</value></data>
   <data name="Module_Program" xml:space="preserve"><value>البرمجة</value></data>
   <data name="Module_Security" xml:space="preserve"><value>الأمان</value></data>
+  <!-- Audit Description keys -->
+  <data name="Desc_Login" xml:space="preserve"><value>تسجيل دخول</value></data>
+  <data name="Desc_Login_User" xml:space="preserve"><value>تسجيل دخول المستخدم '{0}'</value></data>
+  <data name="Desc_Logout" xml:space="preserve"><value>تسجيل خروج</value></data>
+  <data name="Desc_AutoLogout" xml:space="preserve"><value>تسجيل خروج تلقائي (عدم النشاط)</value></data>
+  <data name="Desc_Created" xml:space="preserve"><value>تم إنشاء '{0}'</value></data>
+  <data name="Desc_Modified" xml:space="preserve"><value>تم تعديل '{0}'</value></data>
+  <data name="Desc_Deleted" xml:space="preserve"><value>تم حذف '{0}'</value></data>
+  <data name="Desc_Search" xml:space="preserve"><value>تم إجراء بحث</value></data>
+  <data name="Desc_ForceLogout" xml:space="preserve"><value>فصل قسري لـ '{0}'</value></data>
+  <data name="Desc_Unlock_Account" xml:space="preserve"><value>تم إلغاء قفل الحساب '{0}'</value></data>
+  <data name="Desc_Print_Preview" xml:space="preserve"><value>فتح معاينة الطباعة ({0} سجل)</value></data>
+  <data name="Desc_Export_CSV" xml:space="preserve"><value>تصدير {0} سجل إلى '{1}'</value></data>
+  <data name="Desc_Options_Updated" xml:space="preserve"><value>تم تحديث خيارات التطبيق</value></data>
+  <data name="Desc_Opened_Manufacturers" xml:space="preserve"><value>فتح الصانعون</value></data>
+  <data name="Desc_Opened_Fillers" xml:space="preserve"><value>فتح الحاشيات</value></data>
+  <data name="Desc_Opened_Sites" xml:space="preserve"><value>فتح المواقع</value></data>
+  <data name="Desc_Opened_Terminals" xml:space="preserve"><value>فتح الأجهزة</value></data>
+  <data name="Desc_Opened_BottleTypes" xml:space="preserve"><value>فتح أنواع القوارير</value></data>
+  <data name="Desc_Opened_Options" xml:space="preserve"><value>فتح الخيارات</value></data>
+  <data name="Desc_Opened_AuditLogs" xml:space="preserve"><value>فتح سجل التدقيق</value></data>
+  <data name="Desc_Opened_Stats_Charts" xml:space="preserve"><value>فتح الرسوم البيانية الإحصائية</value></data>
+  <data name="Desc_Program_ViewProgrammed" xml:space="preserve"><value>عرض القوارير المبرمجة</value></data>
+  <data name="Desc_Program_OpenChip" xml:space="preserve"><value>فتح برمجة القارورة</value></data>
+  <data name="Desc_Report_BottleHistory" xml:space="preserve"><value>فتح تقرير سجل القوارير</value></data>
+  <data name="Desc_Report_SingleBottle" xml:space="preserve"><value>فتح تقرير قارورة واحدة</value></data>
+  <data name="Desc_Report_TodaysOps" xml:space="preserve"><value>فتح تقرير عمليات اليوم</value></data>
+  <data name="Desc_Report_Traceability" xml:space="preserve"><value>فتح رسم تتبع المسار</value></data>
+  <data name="Desc_Terminals_DateTime" xml:space="preserve"><value>فتح تاريخ/وقت الأجهزة</value></data>
+  <data name="Desc_Terminals_ViewAll" xml:space="preserve"><value>عرض جميع الأجهزة</value></data>
+  <data name="Desc_Terminals_ViewConnected" xml:space="preserve"><value>عرض الأجهزة المتصلة</value></data>
+  <data name="Desc_Reading_AllData" xml:space="preserve"><value>عرض جميع البيانات</value></data>
+  <data name="Desc_Reading_Incoming" xml:space="preserve"><value>عرض الواردة</value></data>
+  <data name="Desc_Reading_Outcoming" xml:space="preserve"><value>عرض الصادرة</value></data>
+  <data name="Desc_Reading_RejectingIn" xml:space="preserve"><value>عرض الرفض الوارد</value></data>
+  <data name="Desc_Reading_RejectingOut" xml:space="preserve"><value>عرض الرفض الصادر</value></data>
+  <data name="Desc_Reading_PaintingIn" xml:space="preserve"><value>عرض الطلاء الوارد</value></data>
+  <data name="Desc_Reading_PaintingOut" xml:space="preserve"><value>عرض الطلاء الصادر</value></data>
+  <data name="Desc_Reading_MaintenanceIn" xml:space="preserve"><value>عرض الصيانة الواردة</value></data>
+  <data name="Desc_Reading_MaintenanceOut" xml:space="preserve"><value>عرض الصيانة الصادرة</value></data>
+  <data name="Desc_Reading_ReplacementIn" xml:space="preserve"><value>عرض الاستبدال الوارد</value></data>
+  <data name="Desc_Reading_ReplacementOut" xml:space="preserve"><value>عرض الاستبدال الصادر</value></data>
+  <data name="Desc_Reading_PressureTest" xml:space="preserve"><value>عرض اختبار الضغط</value></data>
+  <data name="Desc_Reading_Filling" xml:space="preserve"><value>عرض التعبئة</value></data>
+  <data name="Desc_Stats_All" xml:space="preserve"><value>إحصائيات — الكل</value></data>
+  <data name="Desc_Stats_Incoming" xml:space="preserve"><value>إحصائيات — الواردة</value></data>
+  <data name="Desc_Stats_Outcoming" xml:space="preserve"><value>إحصائيات — الصادرة</value></data>
+  <data name="Desc_Stats_RejectingIn" xml:space="preserve"><value>إحصائيات — الرفض الوارد</value></data>
+  <data name="Desc_Stats_RejectingOut" xml:space="preserve"><value>إحصائيات — الرفض الصادر</value></data>
+  <data name="Desc_Stats_PaintingIn" xml:space="preserve"><value>إحصائيات — الطلاء الوارد</value></data>
+  <data name="Desc_Stats_PaintingOut" xml:space="preserve"><value>إحصائيات — الطلاء الصادر</value></data>
+  <data name="Desc_Stats_MaintenanceIn" xml:space="preserve"><value>إحصائيات — الصيانة الواردة</value></data>
+  <data name="Desc_Stats_MaintenanceOut" xml:space="preserve"><value>إحصائيات — الصيانة الصادرة</value></data>
+  <data name="Desc_Stats_ReplacementIn" xml:space="preserve"><value>إحصائيات — الاستبدال الوارد</value></data>
+  <data name="Desc_Stats_ReplacementOut" xml:space="preserve"><value>إحصائيات — الاستبدال الصادر</value></data>
+  <data name="Desc_Stats_PressureTest" xml:space="preserve"><value>إحصائيات — اختبار الضغط</value></data>
+  <data name="Perm_ViewManufacturers" xml:space="preserve"><value>عرض الشركات المصنِّعة</value></data>
+  <data name="Perm_EditManufacturers" xml:space="preserve"><value>تعديل الشركات المصنِّعة</value></data>
+  <data name="Perm_ViewFillers" xml:space="preserve"><value>عرض شركات التعبئة</value></data>
+  <data name="Perm_EditFillers" xml:space="preserve"><value>تعديل شركات التعبئة</value></data>
+  <data name="Perm_ViewSites" xml:space="preserve"><value>عرض المواقع</value></data>
+  <data name="Perm_EditSites" xml:space="preserve"><value>تعديل المواقع</value></data>
+  <data name="Perm_ViewBottleTypes" xml:space="preserve"><value>عرض أنواع القوارير</value></data>
+  <data name="Perm_EditBottleTypes" xml:space="preserve"><value>تعديل أنواع القوارير</value></data>
+  <data name="Perm_ViewTerminals" xml:space="preserve"><value>عرض الأجهزة الطرفية</value></data>
+  <data name="Perm_EditTerminals" xml:space="preserve"><value>تعديل الأجهزة الطرفية</value></data>
+  <data name="Perm_ViewOptions" xml:space="preserve"><value>عرض الإعدادات</value></data>
+  <data name="Perm_EditOptions" xml:space="preserve"><value>تعديل الإعدادات</value></data>
+  <data name="Perm_ViewReadingData" xml:space="preserve"><value>عرض بيانات القراءة</value></data>
+  <data name="Perm_AccessStatistics" xml:space="preserve"><value>الوصول إلى الإحصائيات</value></data>
+  <data name="Perm_AccessReports" xml:space="preserve"><value>الوصول إلى التقارير</value></data>
+  <data name="Perm_ProgramBottles" xml:space="preserve"><value>برمجة القوارير</value></data>
+  <data name="Perm_ManageUsers" xml:space="preserve"><value>إدارة المستخدمين</value></data>
+  <data name="Perm_ManageRoles" xml:space="preserve"><value>إدارة الأدوار</value></data>
 </root>

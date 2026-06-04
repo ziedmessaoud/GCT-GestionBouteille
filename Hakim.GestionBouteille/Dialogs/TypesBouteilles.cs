@@ -61,7 +61,7 @@ namespace Hakim.GestionBouteille.Dialogs
 
    private void TypesBouteilles_Load(object sender, EventArgs e)
    {
-    AuditService.Log("VIEW", "BottleTypes", "Opened Bottle Types list");
+    AuditService.Log("VIEW", "BottleTypes", "Desc_Opened_BottleTypes");
     BindGrid(Guid.Empty,false );
    }
 
@@ -72,7 +72,7 @@ namespace Hakim.GestionBouteille.Dialogs
     {
      var bt = new Data.BottlesTypes();
      string btName = bt.LoadByPrimaryKey(typebouteille.EntityId) ? bt.Name : "?";
-     AuditService.Log("CREATE", "BottleTypes", $"Created bottle type '{btName}'");
+     AuditService.Log("CREATE", "BottleTypes", $"Desc_Created|{btName}");
      BindGrid(typebouteille.EntityId,false );
     }
    }
@@ -98,7 +98,7 @@ namespace Hakim.GestionBouteille.Dialogs
       {
         bottlesTypes.MarkAsDeleted();
         bottlesTypes.Save();
-        AuditService.Log("DELETE", "BottleTypes", $"Deleted bottle type '{name}'");
+        AuditService.Log("DELETE", "BottleTypes", $"Desc_Deleted|{name}");
        BindGrid(Guid.Empty,true );
       }
      }
@@ -111,7 +111,7 @@ namespace Hakim.GestionBouteille.Dialogs
      e.Result = bottlesTypes.Search(e.Name , e.Code);
      if (e.Result)
      {
-       AuditService.Log("VIEW", "BottleTypes", "Search performed");
+       AuditService.Log("VIEW", "BottleTypes", "Desc_Search");
        BindGrid(bottlesTypes, Guid.Empty);
        lastSearchArgs = e;
      }
@@ -177,7 +177,7 @@ namespace Hakim.GestionBouteille.Dialogs
      TypeBouteille typebouteille = new TypeBouteille(new Guid(sId));
      if (typebouteille.ShowDialog(this) == DialogResult.OK)
      {
-      AuditService.Log("UPDATE", "BottleTypes", $"Modified bottle type '{sName}'");
+      AuditService.Log("UPDATE", "BottleTypes", $"Desc_Modified|{sName}");
       BindGrid(typebouteille.EntityId, true);
      }
     }

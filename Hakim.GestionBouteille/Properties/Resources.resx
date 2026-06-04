@@ -885,4 +885,78 @@
   <data name="Module_Reports" xml:space="preserve"><value>Reports</value></data>
   <data name="Module_Program" xml:space="preserve"><value>Programming</value></data>
   <data name="Module_Security" xml:space="preserve"><value>Security</value></data>
+  <!-- Audit Description keys -->
+  <data name="Desc_Login" xml:space="preserve"><value>User logged in</value></data>
+  <data name="Desc_Login_User" xml:space="preserve"><value>User '{0}' logged in</value></data>
+  <data name="Desc_Logout" xml:space="preserve"><value>User logged out</value></data>
+  <data name="Desc_AutoLogout" xml:space="preserve"><value>Automatic logout (inactivity)</value></data>
+  <data name="Desc_Created" xml:space="preserve"><value>Created '{0}'</value></data>
+  <data name="Desc_Modified" xml:space="preserve"><value>Modified '{0}'</value></data>
+  <data name="Desc_Deleted" xml:space="preserve"><value>Deleted '{0}'</value></data>
+  <data name="Desc_Search" xml:space="preserve"><value>Search performed</value></data>
+  <data name="Desc_ForceLogout" xml:space="preserve"><value>Forcefully disconnected '{0}'</value></data>
+  <data name="Desc_Unlock_Account" xml:space="preserve"><value>Unlocked account '{0}'</value></data>
+  <data name="Desc_Print_Preview" xml:space="preserve"><value>Print preview opened ({0} entries)</value></data>
+  <data name="Desc_Export_CSV" xml:space="preserve"><value>Exported {0} entries to '{1}'</value></data>
+  <data name="Desc_Options_Updated" xml:space="preserve"><value>Updated application options</value></data>
+  <data name="Desc_Opened_Manufacturers" xml:space="preserve"><value>Opened Manufacturers</value></data>
+  <data name="Desc_Opened_Fillers" xml:space="preserve"><value>Opened Fillers</value></data>
+  <data name="Desc_Opened_Sites" xml:space="preserve"><value>Opened Sites</value></data>
+  <data name="Desc_Opened_Terminals" xml:space="preserve"><value>Opened Terminals</value></data>
+  <data name="Desc_Opened_BottleTypes" xml:space="preserve"><value>Opened Bottle Types</value></data>
+  <data name="Desc_Opened_Options" xml:space="preserve"><value>Opened Options</value></data>
+  <data name="Desc_Opened_AuditLogs" xml:space="preserve"><value>Opened Audit Logs viewer</value></data>
+  <data name="Desc_Opened_Stats_Charts" xml:space="preserve"><value>Opened Statistics Charts</value></data>
+  <data name="Desc_Program_ViewProgrammed" xml:space="preserve"><value>Viewed Programmed Bottles</value></data>
+  <data name="Desc_Program_OpenChip" xml:space="preserve"><value>Opened Program Bottle</value></data>
+  <data name="Desc_Report_BottleHistory" xml:space="preserve"><value>Opened Bottle History report</value></data>
+  <data name="Desc_Report_SingleBottle" xml:space="preserve"><value>Opened Single Bottle report</value></data>
+  <data name="Desc_Report_TodaysOps" xml:space="preserve"><value>Opened Today's Operations report</value></data>
+  <data name="Desc_Report_Traceability" xml:space="preserve"><value>Opened Traceability Graphic</value></data>
+  <data name="Desc_Terminals_DateTime" xml:space="preserve"><value>Opened Terminal Date/Time</value></data>
+  <data name="Desc_Terminals_ViewAll" xml:space="preserve"><value>Viewed All Terminals</value></data>
+  <data name="Desc_Terminals_ViewConnected" xml:space="preserve"><value>Viewed Connected Terminals</value></data>
+  <data name="Desc_Reading_AllData" xml:space="preserve"><value>Viewed All Data</value></data>
+  <data name="Desc_Reading_Incoming" xml:space="preserve"><value>Viewed Incoming</value></data>
+  <data name="Desc_Reading_Outcoming" xml:space="preserve"><value>Viewed Outcoming</value></data>
+  <data name="Desc_Reading_RejectingIn" xml:space="preserve"><value>Viewed Rejecting In</value></data>
+  <data name="Desc_Reading_RejectingOut" xml:space="preserve"><value>Viewed Rejecting Out</value></data>
+  <data name="Desc_Reading_PaintingIn" xml:space="preserve"><value>Viewed Painting In</value></data>
+  <data name="Desc_Reading_PaintingOut" xml:space="preserve"><value>Viewed Painting Out</value></data>
+  <data name="Desc_Reading_MaintenanceIn" xml:space="preserve"><value>Viewed Maintenance In</value></data>
+  <data name="Desc_Reading_MaintenanceOut" xml:space="preserve"><value>Viewed Maintenance Out</value></data>
+  <data name="Desc_Reading_ReplacementIn" xml:space="preserve"><value>Viewed Replacement In</value></data>
+  <data name="Desc_Reading_ReplacementOut" xml:space="preserve"><value>Viewed Replacement Out</value></data>
+  <data name="Desc_Reading_PressureTest" xml:space="preserve"><value>Viewed Pressure Test</value></data>
+  <data name="Desc_Reading_Filling" xml:space="preserve"><value>Viewed Filling</value></data>
+  <data name="Desc_Stats_All" xml:space="preserve"><value>Opened Statistics — All</value></data>
+  <data name="Desc_Stats_Incoming" xml:space="preserve"><value>Opened Statistics — Incoming</value></data>
+  <data name="Desc_Stats_Outcoming" xml:space="preserve"><value>Opened Statistics — Outcoming</value></data>
+  <data name="Desc_Stats_RejectingIn" xml:space="preserve"><value>Opened Statistics — Rejecting In</value></data>
+  <data name="Desc_Stats_RejectingOut" xml:space="preserve"><value>Opened Statistics — Rejecting Out</value></data>
+  <data name="Desc_Stats_PaintingIn" xml:space="preserve"><value>Opened Statistics — Painting In</value></data>
+  <data name="Desc_Stats_PaintingOut" xml:space="preserve"><value>Opened Statistics — Painting Out</value></data>
+  <data name="Desc_Stats_MaintenanceIn" xml:space="preserve"><value>Opened Statistics — Maintenance In</value></data>
+  <data name="Desc_Stats_MaintenanceOut" xml:space="preserve"><value>Opened Statistics — Maintenance Out</value></data>
+  <data name="Desc_Stats_ReplacementIn" xml:space="preserve"><value>Opened Statistics — Replacement In</value></data>
+  <data name="Desc_Stats_ReplacementOut" xml:space="preserve"><value>Opened Statistics — Replacement Out</value></data>
+  <data name="Desc_Stats_PressureTest" xml:space="preserve"><value>Opened Statistics — Pressure Test</value></data>
+  <data name="Perm_ViewManufacturers" xml:space="preserve"><value>View Manufacturers</value></data>
+  <data name="Perm_EditManufacturers" xml:space="preserve"><value>Edit Manufacturers</value></data>
+  <data name="Perm_ViewFillers" xml:space="preserve"><value>View Fillers</value></data>
+  <data name="Perm_EditFillers" xml:space="preserve"><value>Edit Fillers</value></data>
+  <data name="Perm_ViewSites" xml:space="preserve"><value>View Sites</value></data>
+  <data name="Perm_EditSites" xml:space="preserve"><value>Edit Sites</value></data>
+  <data name="Perm_ViewBottleTypes" xml:space="preserve"><value>View Bottle Types</value></data>
+  <data name="Perm_EditBottleTypes" xml:space="preserve"><value>Edit Bottle Types</value></data>
+  <data name="Perm_ViewTerminals" xml:space="preserve"><value>View Terminals</value></data>
+  <data name="Perm_EditTerminals" xml:space="preserve"><value>Edit Terminals</value></data>
+  <data name="Perm_ViewOptions" xml:space="preserve"><value>View Options</value></data>
+  <data name="Perm_EditOptions" xml:space="preserve"><value>Edit Options</value></data>
+  <data name="Perm_ViewReadingData" xml:space="preserve"><value>View Reading Data</value></data>
+  <data name="Perm_AccessStatistics" xml:space="preserve"><value>Access Statistics</value></data>
+  <data name="Perm_AccessReports" xml:space="preserve"><value>Access Reports</value></data>
+  <data name="Perm_ProgramBottles" xml:space="preserve"><value>Program Bottles</value></data>
+  <data name="Perm_ManageUsers" xml:space="preserve"><value>Manage Users</value></data>
+  <data name="Perm_ManageRoles" xml:space="preserve"><value>Manage Roles</value></data>
 </root>

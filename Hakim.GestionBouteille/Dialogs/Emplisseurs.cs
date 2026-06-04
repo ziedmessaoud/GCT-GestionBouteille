@@ -63,7 +63,7 @@ namespace Hakim.GestionBouteille.Dialogs
 
    private void FrmEmplisseurs_Load(object sender, EventArgs e)
    {
-    AuditService.Log("VIEW", "Fillers", "Opened Fillers list");
+    AuditService.Log("VIEW", "Fillers", "Desc_Opened_Fillers");
     BindGrid(Guid.Empty,false );
    }
 
@@ -74,7 +74,7 @@ namespace Hakim.GestionBouteille.Dialogs
     {
      var f = new Data.Fillers();
      string fName = f.LoadByPrimaryKey(emplisseur.EntityId) ? f.Name : "?";
-     AuditService.Log("CREATE", "Fillers", $"Created filler '{fName}'");
+     AuditService.Log("CREATE", "Fillers", $"Desc_Created|{fName}");
      BindGrid(emplisseur.EntityId,false );
     }
    }
@@ -90,7 +90,7 @@ namespace Hakim.GestionBouteille.Dialogs
      e.Result = fillers.Search(e.Name, e.Code);
     if (e.Result)
     {
-      AuditService.Log("VIEW", "Fillers", "Search performed");
+      AuditService.Log("VIEW", "Fillers", "Desc_Search");
       BindGrid(fillers, Guid.Empty);
      lastSearchArgs = e;
     }
@@ -116,7 +116,7 @@ namespace Hakim.GestionBouteille.Dialogs
       {
         fillers.MarkAsDeleted();
         fillers.Save();
-        AuditService.Log("DELETE", "Fillers", $"Deleted filler '{name}'");
+        AuditService.Log("DELETE", "Fillers", $"Desc_Deleted|{name}");
        BindGrid(Guid.Empty,true );
       }
      }
@@ -180,7 +180,7 @@ namespace Hakim.GestionBouteille.Dialogs
      Emplisseur emplisseur = new Emplisseur(new Guid(sId));
      if (emplisseur.ShowDialog(this) == DialogResult.OK)
      {
-      AuditService.Log("UPDATE", "Fillers", $"Modified filler '{sName}'");
+      AuditService.Log("UPDATE", "Fillers", $"Desc_Modified|{sName}");
       BindGrid(emplisseur.EntityId, true);
      }
     }

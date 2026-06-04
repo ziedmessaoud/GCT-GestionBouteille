@@ -62,7 +62,7 @@ namespace Hakim.GestionBouteille.Dialogs
 
    private void FrmSites_Load(object sender, EventArgs e)
    {
-    AuditService.Log("VIEW", "Sites", "Opened Sites list");
+    AuditService.Log("VIEW", "Sites", "Desc_Opened_Sites");
     BindGrid(Guid.Empty,false );
    }
 
@@ -73,7 +73,7 @@ namespace Hakim.GestionBouteille.Dialogs
     {
      var s = new Data.Sites();
      string sName = s.LoadByPrimaryKey(site.EntityId) ? s.Name : "?";
-     AuditService.Log("CREATE", "Sites", $"Created site '{sName}'");
+     AuditService.Log("CREATE", "Sites", $"Desc_Created|{sName}");
      BindGrid(site.EntityId,false );
     }
    }
@@ -99,7 +99,7 @@ namespace Hakim.GestionBouteille.Dialogs
          {
            sites.MarkAsDeleted();
            sites.Save();
-           AuditService.Log("DELETE", "Sites", $"Deleted site '{name}'");
+           AuditService.Log("DELETE", "Sites", $"Desc_Deleted|{name}");
            BindGrid(Guid.Empty, true);
          }
        }
@@ -112,7 +112,7 @@ namespace Hakim.GestionBouteille.Dialogs
     e.Result = sites.Search(e.Name , e.Code);
     if (e.Result)
     {
-     AuditService.Log("VIEW", "Sites", "Search performed");
+     AuditService.Log("VIEW", "Sites", "Desc_Search");
      BindGrid(sites, Guid.Empty);
      lastSearchArgs = e;
     }
@@ -179,7 +179,7 @@ namespace Hakim.GestionBouteille.Dialogs
      Site site = new Site(new Guid(sId));
      if (site.ShowDialog(this) == DialogResult.OK)
      {
-      AuditService.Log("UPDATE", "Sites", $"Modified site '{sName}'");
+      AuditService.Log("UPDATE", "Sites", $"Desc_Modified|{sName}");
       BindGrid(site.EntityId, true);
      }
     }

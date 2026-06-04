@@ -164,8 +164,9 @@ namespace Hakim.GestionBouteille.Dialogs.Test
           { "PreviousDate",Data.BottlesEntities.ColumnTitles.ColumnToTitle(Data.BottlesEntities.ColumnNames.PreviousDate) },
           { "NextDate",    Data.BottlesEntities.ColumnTitles.ColumnToTitle(Data.BottlesEntities.ColumnNames.NextDate) },
       });
+      ReportTranslator.ApplyModernStyle(report);
       string tmpPath = report.FileName;
-      using (var frm = new ReportForm(report)) { frm.ShowDialog(this); }
+      using (var frm = new ReportForm(report, Properties.Resources.Report_BottlesHistoryTitle)) { frm.ShowDialog(this); }
       report.Close();
       report.Dispose();
       try { System.IO.File.Delete(tmpPath); } catch { }

@@ -1,75 +1,107 @@
+using System.Drawing;
+using System.Windows.Forms;
+
 namespace Hakim.GestionBouteille.Dialogs.Test
 {
-  partial class ReportForm
-  {
-    /// <summary>
-    /// Required designer variable.
-    /// </summary>
-    private System.ComponentModel.IContainer components = null;
-
-    /// <summary>
-    /// Clean up any resources being used.
-    /// </summary>
-    /// <param name="disposing">true if managed resources should be disposed; otherwise, false.</param>
-    protected override void Dispose(bool disposing)
+    partial class ReportForm
     {
-      if (disposing)
-      {
-        // Disconnect the viewer from the report BEFORE the viewer is disposed.
-        // Without this, Crystal Reports' native engine marks the report's layout
-        // as "unloaded" while its internal state is still partially dirty, causing
-        // the corrupted state to bleed into the next report render (random rotation,
-        // misalignment, missing data). Clearing ReportSource first lets the engine
-        // release its hold cleanly so the caller can close/dispose the document safely.
-        try { crystalReportBottlesEntities.ReportSource = null; } catch { }
-        // Explicitly dispose the viewer now (before base.Dispose traverses Controls)
-        // so its internal COM objects are released in a controlled, deterministic order.
-        try { crystalReportBottlesEntities.Dispose(); } catch { }
-        if (components != null)
-          components.Dispose();
-      }
-      base.Dispose(disposing);
+        private System.ComponentModel.IContainer components = null;
+
+        protected override void Dispose(bool disposing)
+        {
+            if (disposing)
+            {
+                // Disconnect the viewer from the report BEFORE the viewer is disposed.
+                // Without this, Crystal Reports' native engine marks the report's layout
+                // as "unloaded" while its internal state is still partially dirty, causing
+                // the corrupted state to bleed into the next report render.
+                try { crystalViewer.ReportSource = null; } catch { }
+                try { crystalViewer.Dispose(); }          catch { }
+                if (components != null) components.Dispose();
+            }
+            base.Dispose(disposing);
+        }
+
+        #region Windows Form Designer generated code
+
+        private void InitializeComponent()
+        {
+            this.pnlHeader   = new System.Windows.Forms.Panel();
+            this.lblCompany  = new System.Windows.Forms.Label();
+            this.lblDocTitle = new System.Windows.Forms.Label();
+            this.lblMeta     = new System.Windows.Forms.Label();
+            this.pnlSep      = new System.Windows.Forms.Panel();
+            this.crystalViewer = new CrystalDecisions.Windows.Forms.CrystalReportViewer();
+            this.SuspendLayout();
+
+            // ── Header panel ──────────────────────────────────────────────────
+            this.pnlHeader.Dock      = DockStyle.Top;
+            this.pnlHeader.Height    = 82;
+            this.pnlHeader.BackColor = Color.FromArgb(30, 42, 58);
+            this.pnlHeader.Padding   = new Padding(20, 0, 20, 0);
+            this.pnlHeader.Controls.Add(this.lblCompany);
+            this.pnlHeader.Controls.Add(this.lblDocTitle);
+            this.pnlHeader.Controls.Add(this.lblMeta);
+
+            // lblCompany
+            this.lblCompany.Text      = "HAKIM TECHNOLOGIE \u2014 Syst\u00e8me GCT";
+            this.lblCompany.Font      = new Font("Segoe UI", 13f, FontStyle.Bold);
+            this.lblCompany.ForeColor = Color.White;
+            this.lblCompany.AutoSize  = true;
+            this.lblCompany.Location  = new System.Drawing.Point(20, 12);
+
+            // lblDocTitle  (filled in code-behind)
+            this.lblDocTitle.Text      = "";
+            this.lblDocTitle.Font      = new Font("Segoe UI", 9.5f);
+            this.lblDocTitle.ForeColor = Color.FromArgb(178, 205, 234);
+            this.lblDocTitle.AutoSize  = true;
+            this.lblDocTitle.Location  = new System.Drawing.Point(22, 38);
+
+            // lblMeta  (filled in code-behind)
+            this.lblMeta.Text      = "";
+            this.lblMeta.Font      = new Font("Segoe UI", 8f);
+            this.lblMeta.ForeColor = Color.FromArgb(130, 150, 170);
+            this.lblMeta.AutoSize  = true;
+            this.lblMeta.Location  = new System.Drawing.Point(22, 60);
+
+            // ── 1 px separator ────────────────────────────────────────────────
+            this.pnlSep.Dock      = DockStyle.Top;
+            this.pnlSep.Height    = 2;
+            this.pnlSep.BackColor = Color.FromArgb(30, 136, 229);
+
+            // ── Crystal Reports viewer ─────────────────────────────────────────
+            this.crystalViewer.ActiveViewIndex   = -1;
+            this.crystalViewer.BorderStyle        = BorderStyle.None;
+            this.crystalViewer.Dock               = DockStyle.Fill;
+            this.crystalViewer.DisplayGroupTree   = false;
+            this.crystalViewer.SelectionFormula   = "";
+            this.crystalViewer.ViewTimeSelectionFormula = "";
+
+            // ── Form ──────────────────────────────────────────────────────────
+            this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
+            this.AutoScaleMode       = AutoScaleMode.Font;
+            this.ClientSize          = new System.Drawing.Size(980, 680);
+            this.MinimumSize         = new System.Drawing.Size(800, 500);
+            this.Name                = "ReportForm";
+            this.Text                = "Rapport";
+            this.WindowState         = FormWindowState.Maximized;
+            this.FormBorderStyle     = FormBorderStyle.Sizable;
+
+            // Controls added in correct Z-order: Fill first, then Top panels overlay
+            this.Controls.Add(this.crystalViewer);
+            this.Controls.Add(this.pnlSep);
+            this.Controls.Add(this.pnlHeader);
+
+            this.ResumeLayout(false);
+        }
+
+        #endregion
+
+        private System.Windows.Forms.Panel                          pnlHeader;
+        private System.Windows.Forms.Label                          lblCompany;
+        private System.Windows.Forms.Label                          lblDocTitle;
+        private System.Windows.Forms.Label                          lblMeta;
+        private System.Windows.Forms.Panel                          pnlSep;
+        private CrystalDecisions.Windows.Forms.CrystalReportViewer crystalViewer;
     }
-
-    #region Windows Form Designer generated code
-
-    /// <summary>
-    /// Required method for Designer support - do not modify
-    /// the contents of this method with the code editor.
-    /// </summary>
-    private void InitializeComponent()
-    {
-      this.crystalReportBottlesEntities = new CrystalDecisions.Windows.Forms.CrystalReportViewer();
-      this.SuspendLayout();
-      // 
-      // crystalReportBottlesEntities
-      // 
-      this.crystalReportBottlesEntities.ActiveViewIndex = -1;
-      this.crystalReportBottlesEntities.BorderStyle = System.Windows.Forms.BorderStyle.FixedSingle;
-      this.crystalReportBottlesEntities.Dock = System.Windows.Forms.DockStyle.Fill;
-      this.crystalReportBottlesEntities.Location = new System.Drawing.Point(0, 0);
-      this.crystalReportBottlesEntities.Name = "crystalReportBottlesEntities";
-      this.crystalReportBottlesEntities.SelectionFormula = "";
-      this.crystalReportBottlesEntities.Size = new System.Drawing.Size(816, 620);
-      this.crystalReportBottlesEntities.TabIndex = 0;
-      this.crystalReportBottlesEntities.ViewTimeSelectionFormula = "";
-      // 
-      // ReportForm
-      // 
-      this.AutoScaleDimensions = new System.Drawing.SizeF(6F, 13F);
-      this.AutoScaleMode = System.Windows.Forms.AutoScaleMode.Font;
-      this.ClientSize = new System.Drawing.Size(816, 620);
-      this.Controls.Add(this.crystalReportBottlesEntities);
-      this.FormBorderStyle = System.Windows.Forms.FormBorderStyle.FixedSingle;
-      this.Name = "ReportForm";
-      this.Text = "Print";
-      this.WindowState = System.Windows.Forms.FormWindowState.Maximized;
-      this.ResumeLayout(false);
-
-    }
-
-    #endregion
-
-    private CrystalDecisions.Windows.Forms.CrystalReportViewer crystalReportBottlesEntities;
-  }
 }

@@ -316,7 +316,7 @@ namespace Hakim.GestionBouteille.Forms
 
       if (result.Success)
       {
-        AuditService.Log("LOGIN", "Auth", $"User '{username}' logged in");
+        AuditService.Log("LOGIN", "Auth", $"Desc_Login_User|{username}");
         SessionService.StartSession(SessionManager.UserId, SessionManager.Username);
 
         var main = new MainForm(this);

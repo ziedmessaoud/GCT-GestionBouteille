@@ -240,7 +240,7 @@ namespace Hakim.GestionBouteille.Dialogs
 
     private void Options_Load(object sender, EventArgs e)
     {
-      AuditService.Log("VIEW", "Options", "Opened Options");
+      AuditService.Log("VIEW", "Options", "Desc_Opened_Options");
     }
 
     #endregion
@@ -267,7 +267,7 @@ namespace Hakim.GestionBouteille.Dialogs
         options.MaintenancePeriod = maintenancePeriod;
         options.ReplacementPeriod = replacementPeriod;
         options.Save();
-        AuditService.Log("UPDATE", "Options", "Updated application options");
+        AuditService.Log("UPDATE", "Options", "Desc_Options_Updated");
         DialogResult = DialogResult.OK;
         App.LoadOptions();
       }
