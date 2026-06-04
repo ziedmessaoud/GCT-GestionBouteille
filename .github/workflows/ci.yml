@@ -142,6 +142,36 @@ jobs:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
 
   # ─────────────────────────────────────────────
+  # Docker Build — Conteneurisation API ASP.NET
+  # Windows container (IIS + .NET Framework 4.7.2)
+  # continue-on-error: true — image Windows Server
+  # Core (~4 GB) peut dépasser le timeout runner
+  # ─────────────────────────────────────────────
+  docker-build:
+    name: Docker Build — API
+    runs-on: windows-latest
+    needs: build-dotnet
+    continue-on-error: true
+
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4.2.2
+
+      - name: Switch Docker to Windows containers
+        shell: pwsh
+        run: |
+          & "$env:ProgramFiles\Docker\Docker\DockerCli.exe" -SwitchWindowsEngine
+          Start-Sleep -s 30
+
+      - name: Build Docker image (multi-stage)
+        shell: pwsh
+        run: |
+          docker build `
+            -t gct-api:latest `
+            -f Hakim.GestionBouteille.Api/Dockerfile `
+            .
+
+  # ─────────────────────────────────────────────
   # SonarCloud Analysis
   # ─────────────────────────────────────────────
   sonarqube:
